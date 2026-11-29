@@ -55,7 +55,30 @@ To remove the dev registration later: close Rhino, then delete the registry key 
 - **WP-1C.** Off-screen rendering works without docking, so `RGUiSnapshot` can render any panel type without opening it in Rhino.
 - **WP-1D.** External skins can ship fonts and style `RhinoGuire.UI` types from loose XAML. Loose XAML can't have code-behind (`x:Class`), as planned.
 - **WP-4A.** The plugin's `bin` contains a `System.IO.Packaging.dll` from ClosedXML's dependency graph that Rhino never loads (the runtime's copy wins). It can be left out of the Yak package once the release build is checked.
-- **Panel size on first open (WP-1C, then every tool WP).** New panels open small: 190 × 173 px in a spawned Rhino, and Aksel found the spike panel small in his own Rhino too. Give each tool panel a sensible size on first open (a minimum width, or the dock size Rhino offers when registering the panel) and check it as part of each tool's smoke test. Raised at Gate 0, deferred to the tool work.
+- **Panel size on first open (WP-1C, then every tool WP).** New panels open small: 190 × 173 px in a spawned Rhino, and Aksel found the spike panel small in his own Rhino too. Give each tool panel a sensible size on first open (a minimum width, or the dock size Rhino offers when registering the panel) and check it as part of each tool's smoke test. Raised at Gate 0, deferred to the tool work. **Resolved in WP-1C**, see "Panel size on first open" below.
+
+## Panel size on first open (WP-1C)
+
+Rhino 8.37, spawned slot, 150 % display scaling. Found by decompiling RhinoCommon, RhinoWindows and Eto.Wpf (ILSpy) and checked with the Debug command `RGShellCheck`.
+
+| Route | Result |
+| --- | --- |
+| `Panels.RegisterPanel` overloads, `PanelType`, attributes | None takes a size. RhinoCommon has no public way to size a dock bar. |
+| `MinWidth` / `MinHeight` on the WPF panel | Rhino does read them (`StackedDialogPageService.TryGetControlMinimumSize`, `WpfElementHostBase`), but Rhino 8 hosts the WPF panel inside an Eto `NativeControlHost`, and Eto's `WpfFrameworkElement.SetSize` overwrites the element's `MinWidth`/`MinHeight` with its own preferred size (none). The panel still opens 190 × 173 DIP; the instance's `MinWidth` reads 0 afterwards. |
+| `Panels.OpenPanelAsSibling(id, PanelIds.Layers)` | Returned false in the slot, Layers panel open or not. Not pursued. |
+| RhinoWindows `DockBar` (`FromDictionary`, `ResizeFloating`, `Sizes`) | Rhino 8 panel containers are not in that registry ("dock bar not found"). Kept as a guarded fallback in `DockBarSizer`. |
+| **Size the floating Eto window** | A new panel floats in an `Eto.Wpf.Forms.EtoFormWindow` (200 × 200 DIP). Setting that window's `Width`/`Height` works: the panel opens at **360 × 480 DIP** (window 370 × 507, the rest is tab strip and borders), and Rhino keeps that size when the panel is closed and reopened. |
+
+What the shell does (`Shell/ToolPanel.cs`): the first time a panel type is ever shown, on its first `Loaded`, `EnsureInitialSize()` widens the hosting window to `InitialWidth` × `InitialHeight` (default 360 × 480 DIP, overridable per tool) plus the window chrome, falling back to `DockBarSizer` when the panel is not in a WPF window. A per-user flag (`panel_sized_<panel guid>` in the plug-in settings) makes it a one-off, so a user who later narrows or docks the panel keeps their layout. `RGShellCheck ForgetSized` clears the flag for the empty tool panel.
+
+Not verified: a panel whose first open lands docked inside an existing container (it took the floating route every time here), and Aksel's own window layout. Each tool's smoke test should note the size on first open.
+
+## Agent notes for the parity harness (WP-1C)
+
+- **Opening a file closes an MCP slot** (`_-Open` → "rhino_closed", and the Rhino process stays behind; the router then re-adopts it as a user slot). Never open fixtures with `_-Open`. The golden dumps and `RGSelfTest` load a fixture into the current document instead (`tools/parity/_golden.py` `load_fixture`, `SelfTest/FixtureLoader.cs`).
+- **MCP `run_csharp`** hung for 300 s on a script that touched a docked WPF panel, and later scripts returned no output. Use a Debug command that prints to the command line instead (`RGShellCheck`, `RGSelfTest`); `run_command` returns that output. A command that returns `Failure` loses its output, so diagnostic commands return `Success` and print the outcome.
+- **Rhino's Python keeps imported modules** between `RunPythonScript` runs: the dump scripts `importlib.reload` their helper and the `_core` modules.
+- Slot windows open off-screen, so a desktop screenshot shows nothing; render panels with `UiSnapshot` (`RGShellCheck Snapshot`).
 
 ## Manual checks for Gate 0
 

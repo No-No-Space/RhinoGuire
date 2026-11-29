@@ -1,0 +1,25 @@
+<shell:ToolPanel x:Class="RhinoGuire.Plugin.Tools.EmptyTool.EmptyToolPanel"
+                 xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                 xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                 xmlns:ctl="clr-namespace:RhinoGuire.UI.Controls;assembly=RhinoGuire.UI"
+                 xmlns:shell="clr-namespace:RhinoGuire.Plugin.Shell">
+    <!-- WP-1C: the smallest real tool. Proves command → docked panel at its initial size → pick → status line,
+         skinned through SkinManager.Attach (ToolPanel). Tool WPs copy this shape (docs/port/RECIPE.md, WP-2A). -->
+    <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+        <StackPanel Margin="{DynamicResource PanelPadding}">
+            <TextBlock Text="DEVELOPER TOOL" Style="{DynamicResource Tool.Text.Eyebrow}" />
+            <TextBlock Text="Empty tool" Style="{DynamicResource Tool.Text.Title}" Margin="0,2,0,8" />
+            <TextBlock Style="{DynamicResource Tool.Text.Secondary}" TextWrapping="Wrap"
+                       Text="Pick any object in a viewport. Its type, layer and user text appear in the status line." />
+
+            <Button x:Name="PickButton" Content="Pick object" Style="{DynamicResource Tool.Button.Primary}"
+                    HorizontalAlignment="Left" Margin="0,16,0,0" Click="OnPickClicked" />
+
+            <ctl:StatusLine x:Name="Status" Kind="Info" Text="Nothing picked yet." Margin="0,12,0,0" />
+
+            <TextBlock Text="DOCUMENT" Style="{DynamicResource Tool.Text.Eyebrow}" Margin="0,24,0,4" />
+            <TextBlock x:Name="DocumentText" Style="{DynamicResource Tool.Text.Caption}" TextWrapping="Wrap" />
+            <TextBlock x:Name="SizeText" Style="{DynamicResource Tool.Text.Caption}" Margin="0,4,0,0" />
+        </StackPanel>
+    </ScrollViewer>
+</shell:ToolPanel>
