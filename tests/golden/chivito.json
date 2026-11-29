@@ -1,0 +1,1241 @@
+{
+ "tool": "chivito",
+ "fixture": "userdata.3dm",
+ "python": "DataVisualization/Chivito.py",
+ "generated": "2026-11-29",
+ "rhino": "8.37.26307.15001",
+ "notes": [
+  "Input workbooks are built by this script (TEMPLATE_ROWS, MAP_ROWS); output workbooks are read back with openpyxl.",
+  "apply_colors runs Type then Floor on the same document: the second starts from the first's colours.",
+  "The legend PNG (on_export_legend_clicked) and the colour scheme generator are UI code and not dumped; WP-2E compares them visually."
+ ],
+ "cases": {
+  "read_keys_from_excel": {
+   "Status": "Open",
+   "Priority": "High",
+   "Zone": "",
+   "Count": "3",
+   "Type": "Overwritten?"
+  },
+  "collect_unique_values": {
+   "Type": [
+    "  Padded  ",
+    "Door",
+    "Furniture",
+    "Room",
+    "Wall",
+    "Window",
+    "door"
+   ],
+   "Name": [
+    "Außenwand",
+    "Büro",
+    "D-01",
+    "D-02",
+    "D-03 fire",
+    "Innenwand",
+    "Küche",
+    "Leading and trailing",
+    "Survey A",
+    "W-01",
+    "W-02"
+   ],
+   "name": [
+    "lowercase key"
+   ],
+   "Elevation": [
+    "101.25",
+    "99.9"
+   ],
+   "Area": [
+    "12",
+    "24.5"
+   ],
+   "Zone": [
+    "North",
+    "South",
+    "south"
+   ],
+   "Floor": [
+    "EG",
+    "OG1"
+   ],
+   "Material": [
+    "Beton C30/37",
+    "Mauerwerk"
+   ],
+   "Status": [
+    "Approved",
+    "Pending",
+    "Rejected",
+    "approved"
+   ]
+  },
+  "write_color_map_excel": {
+   "rows_first": 34,
+   "first": {
+    "sheet": "Color Mapping",
+    "rows": [
+     [
+      "Key",
+      "Value",
+      "R",
+      "G",
+      "B",
+      "A"
+     ],
+     [
+      "Area",
+      "12",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Area",
+      "24.5",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Elevation",
+      "101.25",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Elevation",
+      "99.9",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Floor",
+      "EG",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Floor",
+      "OG1",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Material",
+      "Beton C30/37",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Material",
+      "Mauerwerk",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Name",
+      "Außenwand",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Name",
+      "Büro",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Name",
+      "D-01",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Name",
+      "D-02",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Name",
+      "D-03 fire",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Name",
+      "Innenwand",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Name",
+      "Küche",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Name",
+      "Leading and trailing",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Name",
+      "Survey A",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Name",
+      "W-01",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Name",
+      "W-02",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Status",
+      "Approved",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Status",
+      "Pending",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Status",
+      "Rejected",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Status",
+      "approved",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Type",
+      "  Padded  ",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Type",
+      "Door",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Type",
+      "Furniture",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Type",
+      "Room",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Type",
+      "Wall",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Type",
+      "Window",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Type",
+      "door",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Zone",
+      "North",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Zone",
+      "South",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Zone",
+      "south",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "name",
+      "lowercase key",
+      null,
+      null,
+      null,
+      null
+     ]
+    ],
+    "widths": {
+     "A": 11.0,
+     "B": 22.0,
+     "C": 3.0,
+     "D": 3.0,
+     "E": 3.0,
+     "F": 3.0
+    },
+    "header_bold": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "header_fill": [
+     "00CCCCCC",
+     "00CCCCCC",
+     "00CCCCCC",
+     "00CCCCCC",
+     "00CCCCCC",
+     "00CCCCCC"
+    ]
+   },
+   "rows_second": 34,
+   "second": {
+    "sheet": "Color Mapping",
+    "rows": [
+     [
+      "Key",
+      "Value",
+      "R",
+      "G",
+      "B",
+      "A"
+     ],
+     [
+      "Area",
+      "12",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Area",
+      "24.5",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Elevation",
+      "101.25",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Elevation",
+      "99.9",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Floor",
+      "EG",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Floor",
+      "OG1",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Material",
+      "Beton C30/37",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Material",
+      "Mauerwerk",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Name",
+      "Außenwand",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Name",
+      "Büro",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Name",
+      "D-01",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Name",
+      "D-02",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Name",
+      "D-03 fire",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Name",
+      "Innenwand",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Name",
+      "Küche",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Name",
+      "Leading and trailing",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Name",
+      "Survey A",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Name",
+      "W-01",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Name",
+      "W-02",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Status",
+      "Approved",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Status",
+      "Pending",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Status",
+      "Rejected",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Status",
+      "approved",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Type",
+      "  Padded  ",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Type",
+      "Door",
+      260,
+      20,
+      30,
+      null
+     ],
+     [
+      "Type",
+      "Furniture",
+      270,
+      20,
+      30,
+      128
+     ],
+     [
+      "Type",
+      "Room",
+      280,
+      20,
+      30,
+      null
+     ],
+     [
+      "Type",
+      "Wall",
+      290,
+      20,
+      30,
+      128
+     ],
+     [
+      "Type",
+      "Window",
+      300,
+      20,
+      30,
+      null
+     ],
+     [
+      "Type",
+      "door",
+      310,
+      20,
+      30,
+      128
+     ],
+     [
+      "Zone",
+      "North",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Zone",
+      "South",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "Zone",
+      "south",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "name",
+      "lowercase key",
+      null,
+      null,
+      null,
+      null
+     ]
+    ],
+    "widths": {
+     "A": 11.0,
+     "B": 22.0,
+     "C": 5.0,
+     "D": 4.0,
+     "E": 4.0,
+     "F": 5.0
+    },
+    "header_bold": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "header_fill": [
+     "00CCCCCC",
+     "00CCCCCC",
+     "00CCCCCC",
+     "00CCCCCC",
+     "00CCCCCC",
+     "00CCCCCC"
+    ]
+   }
+  },
+  "read_color_map_from_excel": {
+   "Type": {
+    "Door": [
+     200,
+     30,
+     30,
+     255
+    ],
+    "door": [
+     0,
+     0,
+     255,
+     255
+    ],
+    "Window": [
+     255,
+     0,
+     12,
+     100
+    ],
+    "Wall": [
+     0,
+     0,
+     0,
+     255
+    ],
+    "Unused value": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "Zone": {
+    "North": [
+     10,
+     20,
+     30,
+     40
+    ]
+   },
+   "Floor": {
+    "EG": [
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   "Short": {
+    "row": [
+     1,
+     2,
+     0,
+     255
+    ]
+   }
+  },
+  "analyze|Type": {
+   "value_objects": {
+    "  Padded  ": [
+     "baee6b4d-f685-56df-b2e6-c29e802a7e88"
+    ],
+    "Furniture": [
+     "a122d1de-919b-53f3-a29f-f9b5c8e09a99"
+    ],
+    "Room": [
+     "e6d61c68-ba51-5129-8208-87a121796292",
+     "2b64a882-392a-5200-8b7d-b8d2c9b83329"
+    ],
+    "Wall": [
+     "b01231a8-f010-5d69-b994-819dc715618b",
+     "1781608d-aee0-522f-a21d-6647bf8ec1db"
+    ],
+    "Window": [
+     "fa9cba69-dc40-54a7-af52-6ee0713b4eec",
+     "2ab0818d-dd92-566b-a6c9-05bd975c05af"
+    ],
+    "Door": [
+     "ecf90a5a-02e2-578e-98cb-56830d33214d",
+     "24221e51-aecb-59fd-b669-bf9cf0a34a4d"
+    ],
+    "door": [
+     "97e58e66-c228-5d01-b1af-c56aa80ac7a7"
+    ]
+   },
+   "objects_without_key": [
+    "cadd5906-fd60-5244-aea2-3f8fad1ac9a6",
+    "5a88a62d-803d-5895-b9ac-de3c32533c0c",
+    "30a7206b-01ee-5645-b0fa-5934dd91e543"
+   ]
+  },
+  "analyze|Zone": {
+   "value_objects": {
+    "North": [
+     "2b64a882-392a-5200-8b7d-b8d2c9b83329",
+     "ecf90a5a-02e2-578e-98cb-56830d33214d",
+     "24221e51-aecb-59fd-b669-bf9cf0a34a4d"
+    ],
+    "south": [
+     "fa9cba69-dc40-54a7-af52-6ee0713b4eec"
+    ],
+    "South": [
+     "97e58e66-c228-5d01-b1af-c56aa80ac7a7"
+    ]
+   },
+   "objects_without_key": [
+    "baee6b4d-f685-56df-b2e6-c29e802a7e88",
+    "a122d1de-919b-53f3-a29f-f9b5c8e09a99",
+    "cadd5906-fd60-5244-aea2-3f8fad1ac9a6",
+    "5a88a62d-803d-5895-b9ac-de3c32533c0c",
+    "30a7206b-01ee-5645-b0fa-5934dd91e543",
+    "e6d61c68-ba51-5129-8208-87a121796292",
+    "b01231a8-f010-5d69-b994-819dc715618b",
+    "1781608d-aee0-522f-a21d-6647bf8ec1db",
+    "2ab0818d-dd92-566b-a6c9-05bd975c05af"
+   ]
+  },
+  "apply_colors|Type": {
+   "stats": {
+    "colored": 7,
+    "default": 3,
+    "missing_color_definition": [
+     [
+      "  Padded  ",
+      [
+       "baee6b4d-f685-56df-b2e6-c29e802a7e88"
+      ]
+     ],
+     [
+      "Furniture",
+      [
+       "a122d1de-919b-53f3-a29f-f9b5c8e09a99"
+      ]
+     ],
+     [
+      "Room",
+      [
+       "e6d61c68-ba51-5129-8208-87a121796292",
+       "2b64a882-392a-5200-8b7d-b8d2c9b83329"
+      ]
+     ]
+    ],
+    "unused_color_definitions": [
+     "Unused value"
+    ]
+   },
+   "colours": {
+    "baee6b4d-f685-56df-b2e6-c29e802a7e88": {
+     "source": "ColorFromObject",
+     "rgba": [
+      128,
+      128,
+      128,
+      255
+     ]
+    },
+    "a122d1de-919b-53f3-a29f-f9b5c8e09a99": {
+     "source": "ColorFromObject",
+     "rgba": [
+      128,
+      128,
+      128,
+      255
+     ]
+    },
+    "cadd5906-fd60-5244-aea2-3f8fad1ac9a6": {
+     "source": "ColorFromObject",
+     "rgba": [
+      128,
+      128,
+      128,
+      255
+     ]
+    },
+    "5a88a62d-803d-5895-b9ac-de3c32533c0c": {
+     "source": "ColorFromObject",
+     "rgba": [
+      128,
+      128,
+      128,
+      255
+     ]
+    },
+    "30a7206b-01ee-5645-b0fa-5934dd91e543": {
+     "source": "ColorFromObject",
+     "rgba": [
+      128,
+      128,
+      128,
+      255
+     ]
+    },
+    "e6d61c68-ba51-5129-8208-87a121796292": {
+     "source": "ColorFromObject",
+     "rgba": [
+      128,
+      128,
+      128,
+      255
+     ]
+    },
+    "2b64a882-392a-5200-8b7d-b8d2c9b83329": {
+     "source": "ColorFromObject",
+     "rgba": [
+      128,
+      128,
+      128,
+      255
+     ]
+    },
+    "b01231a8-f010-5d69-b994-819dc715618b": {
+     "source": "ColorFromObject",
+     "rgba": [
+      0,
+      0,
+      0,
+      255
+     ]
+    },
+    "1781608d-aee0-522f-a21d-6647bf8ec1db": {
+     "source": "ColorFromObject",
+     "rgba": [
+      0,
+      0,
+      0,
+      255
+     ]
+    },
+    "fa9cba69-dc40-54a7-af52-6ee0713b4eec": {
+     "source": "ColorFromObject",
+     "rgba": [
+      255,
+      0,
+      12,
+      255
+     ]
+    },
+    "2ab0818d-dd92-566b-a6c9-05bd975c05af": {
+     "source": "ColorFromObject",
+     "rgba": [
+      255,
+      0,
+      12,
+      255
+     ]
+    },
+    "ecf90a5a-02e2-578e-98cb-56830d33214d": {
+     "source": "ColorFromObject",
+     "rgba": [
+      200,
+      30,
+      30,
+      255
+     ]
+    },
+    "97e58e66-c228-5d01-b1af-c56aa80ac7a7": {
+     "source": "ColorFromObject",
+     "rgba": [
+      0,
+      0,
+      255,
+      255
+     ]
+    },
+    "24221e51-aecb-59fd-b669-bf9cf0a34a4d": {
+     "source": "ColorFromObject",
+     "rgba": [
+      200,
+      30,
+      30,
+      255
+     ]
+    }
+   }
+  },
+  "apply_colors|Floor": {
+   "stats": {
+    "colored": 4,
+    "default": 7,
+    "missing_color_definition": [
+     [
+      "OG1",
+      [
+       "b01231a8-f010-5d69-b994-819dc715618b",
+       "fa9cba69-dc40-54a7-af52-6ee0713b4eec",
+       "97e58e66-c228-5d01-b1af-c56aa80ac7a7"
+      ]
+     ]
+    ],
+    "unused_color_definitions": []
+   },
+   "colours": {
+    "baee6b4d-f685-56df-b2e6-c29e802a7e88": {
+     "source": "ColorFromObject",
+     "rgba": [
+      128,
+      128,
+      128,
+      255
+     ]
+    },
+    "a122d1de-919b-53f3-a29f-f9b5c8e09a99": {
+     "source": "ColorFromObject",
+     "rgba": [
+      128,
+      128,
+      128,
+      255
+     ]
+    },
+    "cadd5906-fd60-5244-aea2-3f8fad1ac9a6": {
+     "source": "ColorFromObject",
+     "rgba": [
+      128,
+      128,
+      128,
+      255
+     ]
+    },
+    "5a88a62d-803d-5895-b9ac-de3c32533c0c": {
+     "source": "ColorFromObject",
+     "rgba": [
+      128,
+      128,
+      128,
+      255
+     ]
+    },
+    "30a7206b-01ee-5645-b0fa-5934dd91e543": {
+     "source": "ColorFromObject",
+     "rgba": [
+      128,
+      128,
+      128,
+      255
+     ]
+    },
+    "e6d61c68-ba51-5129-8208-87a121796292": {
+     "source": "ColorFromObject",
+     "rgba": [
+      128,
+      128,
+      128,
+      255
+     ]
+    },
+    "2b64a882-392a-5200-8b7d-b8d2c9b83329": {
+     "source": "ColorFromObject",
+     "rgba": [
+      128,
+      128,
+      128,
+      255
+     ]
+    },
+    "b01231a8-f010-5d69-b994-819dc715618b": {
+     "source": "ColorFromObject",
+     "rgba": [
+      128,
+      128,
+      128,
+      255
+     ]
+    },
+    "1781608d-aee0-522f-a21d-6647bf8ec1db": {
+     "source": "ColorFromObject",
+     "rgba": [
+      5,
+      6,
+      7,
+      255
+     ]
+    },
+    "fa9cba69-dc40-54a7-af52-6ee0713b4eec": {
+     "source": "ColorFromObject",
+     "rgba": [
+      128,
+      128,
+      128,
+      255
+     ]
+    },
+    "2ab0818d-dd92-566b-a6c9-05bd975c05af": {
+     "source": "ColorFromObject",
+     "rgba": [
+      5,
+      6,
+      7,
+      255
+     ]
+    },
+    "ecf90a5a-02e2-578e-98cb-56830d33214d": {
+     "source": "ColorFromObject",
+     "rgba": [
+      5,
+      6,
+      7,
+      255
+     ]
+    },
+    "97e58e66-c228-5d01-b1af-c56aa80ac7a7": {
+     "source": "ColorFromObject",
+     "rgba": [
+      128,
+      128,
+      128,
+      255
+     ]
+    },
+    "24221e51-aecb-59fd-b669-bf9cf0a34a4d": {
+     "source": "ColorFromObject",
+     "rgba": [
+      5,
+      6,
+      7,
+      255
+     ]
+    }
+   }
+  },
+  "apply_keys_to_objects": {
+   "stats": {
+    "objects_processed": 14,
+    "keys_added": 50,
+    "keys_skipped": 20
+   },
+   "user_text": {
+    "baee6b4d-f685-56df-b2e6-c29e802a7e88": {
+     "Count": "3",
+     "Name": "Leading and trailing",
+     "Priority": "High",
+     "Status": "Open",
+     "Type": "  Padded  "
+    },
+    "a122d1de-919b-53f3-a29f-f9b5c8e09a99": {
+     "Count": "3",
+     "Priority": "High",
+     "Status": "Open",
+     "Type": "Furniture"
+    },
+    "cadd5906-fd60-5244-aea2-3f8fad1ac9a6": {
+     "Count": "3",
+     "Priority": "High",
+     "Status": "Open",
+     "Type": "Overwritten?"
+    },
+    "5a88a62d-803d-5895-b9ac-de3c32533c0c": {
+     "Count": "3",
+     "Elevation": "99.9",
+     "Priority": "High",
+     "Status": "Open",
+     "Type": "Overwritten?",
+     "name": "lowercase key"
+    },
+    "30a7206b-01ee-5645-b0fa-5934dd91e543": {
+     "Count": "3",
+     "Elevation": "101.25",
+     "Name": "Survey A",
+     "Priority": "High",
+     "Status": "Open",
+     "Type": "Overwritten?"
+    },
+    "e6d61c68-ba51-5129-8208-87a121796292": {
+     "Area": "12",
+     "Count": "3",
+     "Name": "Küche",
+     "Priority": "High",
+     "Status": "Open",
+     "Type": "Room"
+    },
+    "2b64a882-392a-5200-8b7d-b8d2c9b83329": {
+     "Area": "24.5",
+     "Count": "3",
+     "Name": "Büro",
+     "Priority": "High",
+     "Status": "Open",
+     "Type": "Room",
+     "Zone": "North"
+    },
+    "b01231a8-f010-5d69-b994-819dc715618b": {
+     "Count": "3",
+     "Floor": "OG1",
+     "Material": "Mauerwerk",
+     "Name": "Innenwand",
+     "Priority": "High",
+     "Status": "Open",
+     "Type": "Wall"
+    },
+    "1781608d-aee0-522f-a21d-6647bf8ec1db": {
+     "Count": "3",
+     "Floor": "EG",
+     "Material": "Beton C30/37",
+     "Name": "Außenwand",
+     "Priority": "High",
+     "Status": "Open",
+     "Type": "Wall"
+    },
+    "fa9cba69-dc40-54a7-af52-6ee0713b4eec": {
+     "Count": "3",
+     "Floor": "OG1",
+     "Name": "W-02",
+     "Priority": "High",
+     "Status": "Rejected",
+     "Type": "Window",
+     "Zone": "south"
+    },
+    "2ab0818d-dd92-566b-a6c9-05bd975c05af": {
+     "Count": "3",
+     "Floor": "EG",
+     "Name": "W-01",
+     "Priority": "High",
+     "Status": "Pending",
+     "Type": "Window"
+    },
+    "ecf90a5a-02e2-578e-98cb-56830d33214d": {
+     "Count": "3",
+     "Floor": "EG",
+     "Name": "D-03 fire",
+     "Priority": "High",
+     "Status": "Open",
+     "Type": "Door",
+     "Zone": "North"
+    },
+    "97e58e66-c228-5d01-b1af-c56aa80ac7a7": {
+     "Count": "3",
+     "Floor": "OG1",
+     "Name": "D-02",
+     "Priority": "High",
+     "Status": "approved",
+     "Type": "door",
+     "Zone": "South"
+    },
+    "24221e51-aecb-59fd-b669-bf9cf0a34a4d": {
+     "Count": "3",
+     "Floor": "EG",
+     "Name": "D-01",
+     "Priority": "High",
+     "Status": "Approved",
+     "Type": "Door",
+     "Zone": "North"
+    }
+   }
+  }
+ }
+}

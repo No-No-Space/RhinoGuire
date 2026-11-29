@@ -1,0 +1,770 @@
+{
+ "tool": "arriero",
+ "fixture": "userdata.3dm",
+ "python": "DataExporterImporter/Arriero.py",
+ "generated": "2026-11-29",
+ "rhino": "8.37.26307.15001",
+ "notes": [
+  "Export: GetObjects returns every object in document order; the workbook is read back with openpyxl (values_only).",
+  "Import: the workbook in IMPORT_ROWS (this script) is imported once per scenario; the document is restored between scenarios.",
+  "The timestamped backup (create_backup) is answered 'No' in every scenario: it only re-runs export."
+ ],
+ "cases": {
+  "export": {
+   "workbook": {
+    "sheet": "Rhino Object Data",
+    "rows": [
+     [
+      "GUID",
+      "Area",
+      "Elevation",
+      "Floor",
+      "Material",
+      "Name",
+      "Status",
+      "Type",
+      "Zone",
+      "name"
+     ],
+     [
+      "baee6b4d-f685-56df-b2e6-c29e802a7e88",
+      null,
+      null,
+      null,
+      null,
+      "Leading and trailing",
+      null,
+      "  Padded  ",
+      null,
+      null
+     ],
+     [
+      "a122d1de-919b-53f3-a29f-f9b5c8e09a99",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "Furniture",
+      null,
+      null
+     ],
+     [
+      "cadd5906-fd60-5244-aea2-3f8fad1ac9a6",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "5a88a62d-803d-5895-b9ac-de3c32533c0c",
+      null,
+      "99.9",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "lowercase key"
+     ],
+     [
+      "30a7206b-01ee-5645-b0fa-5934dd91e543",
+      null,
+      "101.25",
+      null,
+      null,
+      "Survey A",
+      null,
+      null,
+      null,
+      null
+     ],
+     [
+      "e6d61c68-ba51-5129-8208-87a121796292",
+      "12",
+      null,
+      null,
+      null,
+      "Küche",
+      null,
+      "Room",
+      null,
+      null
+     ],
+     [
+      "2b64a882-392a-5200-8b7d-b8d2c9b83329",
+      "24.5",
+      null,
+      null,
+      null,
+      "Büro",
+      null,
+      "Room",
+      "North",
+      null
+     ],
+     [
+      "b01231a8-f010-5d69-b994-819dc715618b",
+      null,
+      null,
+      "OG1",
+      "Mauerwerk",
+      "Innenwand",
+      null,
+      "Wall",
+      null,
+      null
+     ],
+     [
+      "1781608d-aee0-522f-a21d-6647bf8ec1db",
+      null,
+      null,
+      "EG",
+      "Beton C30/37",
+      "Außenwand",
+      null,
+      "Wall",
+      null,
+      null
+     ],
+     [
+      "fa9cba69-dc40-54a7-af52-6ee0713b4eec",
+      null,
+      null,
+      "OG1",
+      null,
+      "W-02",
+      "Rejected",
+      "Window",
+      "south",
+      null
+     ],
+     [
+      "2ab0818d-dd92-566b-a6c9-05bd975c05af",
+      null,
+      null,
+      "EG",
+      null,
+      "W-01",
+      "Pending",
+      "Window",
+      null,
+      null
+     ],
+     [
+      "ecf90a5a-02e2-578e-98cb-56830d33214d",
+      null,
+      null,
+      "EG",
+      null,
+      "D-03 fire",
+      null,
+      "Door",
+      "North",
+      null
+     ],
+     [
+      "97e58e66-c228-5d01-b1af-c56aa80ac7a7",
+      null,
+      null,
+      "OG1",
+      null,
+      "D-02",
+      "approved",
+      "door",
+      "South",
+      null
+     ],
+     [
+      "24221e51-aecb-59fd-b669-bf9cf0a34a4d",
+      null,
+      null,
+      "EG",
+      null,
+      "D-01",
+      "Approved",
+      "Door",
+      "North",
+      null
+     ]
+    ]
+   },
+   "messages": 1
+  },
+  "import|create_keys": {
+   "options": {
+    "create_backup": false,
+    "create_missing_keys": true,
+    "update_empty": false,
+    "placeholder": "",
+    "only_selected": false
+   },
+   "selection": null,
+   "messages": [
+    "Import Complete!\n\nObjects updated: 6\nKeys created: 7\nKeys updated: 8\nKeys deleted: 0\n\nGUIDs not found: 2\n  - 00000000-0000-0000-0000-000000000001\n  - not-a-guid"
+   ],
+   "user_text": {
+    "baee6b4d-f685-56df-b2e6-c29e802a7e88": {
+     "Name": "Leading and trailing",
+     "Type": "  Padded  "
+    },
+    "a122d1de-919b-53f3-a29f-f9b5c8e09a99": {
+     "Type": "Furniture"
+    },
+    "cadd5906-fd60-5244-aea2-3f8fad1ac9a6": {
+     "NewKey": "x",
+     "Type": "Box"
+    },
+    "5a88a62d-803d-5895-b9ac-de3c32533c0c": {
+     "Elevation": "99.9",
+     "name": "lowercase key"
+    },
+    "30a7206b-01ee-5645-b0fa-5934dd91e543": {
+     "Elevation": "101.25",
+     "Name": "Survey A"
+    },
+    "e6d61c68-ba51-5129-8208-87a121796292": {
+     "Area": "12",
+     "Name": "Küche",
+     "Type": "Room"
+    },
+    "2b64a882-392a-5200-8b7d-b8d2c9b83329": {
+     "Area": "24.5",
+     "Name": "Büro",
+     "Type": "Room",
+     "Zone": "North"
+    },
+    "b01231a8-f010-5d69-b994-819dc715618b": {
+     "Floor": "OG1",
+     "Material": "Mauerwerk",
+     "Name": "Innenwand",
+     "Type": "Wall"
+    },
+    "1781608d-aee0-522f-a21d-6647bf8ec1db": {
+     "Floor": "EG",
+     "Material": "Beton C30/37",
+     "Name": "Außenwand",
+     "NewKey": "2.5",
+     "Status": "Done",
+     "Type": "Wall",
+     "Zone": "West"
+    },
+    "fa9cba69-dc40-54a7-af52-6ee0713b4eec": {
+     "Floor": "OG1",
+     "Name": "W-02",
+     "Status": "Rejected",
+     "Type": "Window",
+     "Zone": "south"
+    },
+    "2ab0818d-dd92-566b-a6c9-05bd975c05af": {
+     "Floor": "EG",
+     "Name": "W-01",
+     "NewKey": "5",
+     "Status": "Pending",
+     "Type": "Window"
+    },
+    "ecf90a5a-02e2-578e-98cb-56830d33214d": {
+     "Floor": "EG",
+     "Name": "D-03 fire",
+     "Type": "Door",
+     "Zone": "North"
+    },
+    "97e58e66-c228-5d01-b1af-c56aa80ac7a7": {
+     "Floor": "OG1",
+     "Name": "D-02",
+     "Status": "Approved",
+     "Type": "door",
+     "Zone": "South"
+    },
+    "24221e51-aecb-59fd-b669-bf9cf0a34a4d": {
+     "Floor": "EG",
+     "Name": "D-01 edited",
+     "NewKey": "new A",
+     "Status": "Approved",
+     "Type": "Door",
+     "Zone": "North"
+    }
+   }
+  },
+  "import|no_create": {
+   "options": {
+    "create_backup": false,
+    "create_missing_keys": false,
+    "update_empty": false,
+    "placeholder": "",
+    "only_selected": false
+   },
+   "selection": null,
+   "messages": [
+    "Import Complete!\n\nObjects updated: 6\nKeys created: 0\nKeys updated: 10\nKeys deleted: 0\n\nGUIDs not found: 2\n  - 00000000-0000-0000-0000-000000000001\n  - not-a-guid"
+   ],
+   "user_text": {
+    "baee6b4d-f685-56df-b2e6-c29e802a7e88": {
+     "Name": "Leading and trailing",
+     "Type": "  Padded  "
+    },
+    "a122d1de-919b-53f3-a29f-f9b5c8e09a99": {
+     "Type": "Furniture"
+    },
+    "cadd5906-fd60-5244-aea2-3f8fad1ac9a6": {
+     "NewKey": "x",
+     "Type": "Box"
+    },
+    "5a88a62d-803d-5895-b9ac-de3c32533c0c": {
+     "Elevation": "99.9",
+     "name": "lowercase key"
+    },
+    "30a7206b-01ee-5645-b0fa-5934dd91e543": {
+     "Elevation": "101.25",
+     "Name": "Survey A"
+    },
+    "e6d61c68-ba51-5129-8208-87a121796292": {
+     "Area": "12",
+     "Name": "Küche",
+     "Type": "Room"
+    },
+    "2b64a882-392a-5200-8b7d-b8d2c9b83329": {
+     "Area": "24.5",
+     "Name": "Büro",
+     "Type": "Room",
+     "Zone": "North"
+    },
+    "b01231a8-f010-5d69-b994-819dc715618b": {
+     "Floor": "OG1",
+     "Material": "Mauerwerk",
+     "Name": "Innenwand",
+     "Type": "Wall"
+    },
+    "1781608d-aee0-522f-a21d-6647bf8ec1db": {
+     "Floor": "EG",
+     "Material": "Beton C30/37",
+     "Name": "Außenwand",
+     "Type": "Wall"
+    },
+    "fa9cba69-dc40-54a7-af52-6ee0713b4eec": {
+     "Floor": "OG1",
+     "Name": "W-02",
+     "Status": "Rejected",
+     "Type": "Window",
+     "Zone": "south"
+    },
+    "2ab0818d-dd92-566b-a6c9-05bd975c05af": {
+     "Floor": "EG",
+     "Name": "W-01",
+     "Status": "Pending",
+     "Type": "Window"
+    },
+    "ecf90a5a-02e2-578e-98cb-56830d33214d": {
+     "Floor": "EG",
+     "Name": "D-03 fire",
+     "Type": "Door",
+     "Zone": "North"
+    },
+    "97e58e66-c228-5d01-b1af-c56aa80ac7a7": {
+     "Floor": "OG1",
+     "Name": "D-02",
+     "Status": "Approved",
+     "Type": "door",
+     "Zone": "South"
+    },
+    "24221e51-aecb-59fd-b669-bf9cf0a34a4d": {
+     "Floor": "EG",
+     "Name": "D-01 edited",
+     "Status": "Approved",
+     "Type": "Door",
+     "Zone": "North"
+    }
+   }
+  },
+  "import|empty_deletes": {
+   "options": {
+    "create_backup": false,
+    "create_missing_keys": true,
+    "update_empty": true,
+    "placeholder": "",
+    "only_selected": false
+   },
+   "selection": null,
+   "messages": [
+    "Import Complete!\n\nObjects updated: 6\nKeys created: 5\nKeys updated: 10\nKeys deleted: 6\n\nGUIDs not found: 2\n  - 00000000-0000-0000-0000-000000000001\n  - not-a-guid"
+   ],
+   "user_text": {
+    "baee6b4d-f685-56df-b2e6-c29e802a7e88": {
+     "Name": "Leading and trailing",
+     "Type": "  Padded  "
+    },
+    "a122d1de-919b-53f3-a29f-f9b5c8e09a99": {
+     "Type": "Furniture"
+    },
+    "cadd5906-fd60-5244-aea2-3f8fad1ac9a6": {
+     "NewKey": "x",
+     "Type": "Box"
+    },
+    "5a88a62d-803d-5895-b9ac-de3c32533c0c": {
+     "Elevation": "99.9",
+     "name": "lowercase key"
+    },
+    "30a7206b-01ee-5645-b0fa-5934dd91e543": {
+     "Elevation": "101.25"
+    },
+    "e6d61c68-ba51-5129-8208-87a121796292": {
+     "Area": "12",
+     "Name": "Küche",
+     "Type": "Room"
+    },
+    "2b64a882-392a-5200-8b7d-b8d2c9b83329": {
+     "Area": "24.5",
+     "Name": "Büro",
+     "Type": "Room",
+     "Zone": "North"
+    },
+    "b01231a8-f010-5d69-b994-819dc715618b": {
+     "Floor": "OG1",
+     "Material": "Mauerwerk",
+     "Name": "Innenwand",
+     "Type": "Wall"
+    },
+    "1781608d-aee0-522f-a21d-6647bf8ec1db": {
+     "Floor": "EG",
+     "Material": "Beton C30/37",
+     "Name": "Außenwand",
+     "NewKey": "2.5",
+     "Status": "Done",
+     "Zone": "West"
+    },
+    "fa9cba69-dc40-54a7-af52-6ee0713b4eec": {
+     "Floor": "OG1",
+     "Name": "W-02",
+     "Status": "Rejected",
+     "Type": "Window",
+     "Zone": "south"
+    },
+    "2ab0818d-dd92-566b-a6c9-05bd975c05af": {
+     "Floor": "EG",
+     "Name": "W-01",
+     "NewKey": "5",
+     "Type": "Window"
+    },
+    "ecf90a5a-02e2-578e-98cb-56830d33214d": {
+     "Floor": "EG",
+     "Name": "D-03 fire",
+     "Type": "Door",
+     "Zone": "North"
+    },
+    "97e58e66-c228-5d01-b1af-c56aa80ac7a7": {
+     "Floor": "OG1",
+     "Status": "Approved",
+     "Type": "door"
+    },
+    "24221e51-aecb-59fd-b669-bf9cf0a34a4d": {
+     "Floor": "EG",
+     "Name": "D-01 edited",
+     "NewKey": "new A",
+     "Type": "Door",
+     "Zone": "North"
+    }
+   }
+  },
+  "import|empty_placeholder": {
+   "options": {
+    "create_backup": false,
+    "create_missing_keys": true,
+    "update_empty": true,
+    "placeholder": "TBD",
+    "only_selected": false
+   },
+   "selection": null,
+   "messages": [
+    "Import Complete!\n\nObjects updated: 6\nKeys created: 14\nKeys updated: 16\nKeys deleted: 0\n\nGUIDs not found: 2\n  - 00000000-0000-0000-0000-000000000001\n  - not-a-guid"
+   ],
+   "user_text": {
+    "baee6b4d-f685-56df-b2e6-c29e802a7e88": {
+     "Name": "Leading and trailing",
+     "Type": "  Padded  "
+    },
+    "a122d1de-919b-53f3-a29f-f9b5c8e09a99": {
+     "Type": "Furniture"
+    },
+    "cadd5906-fd60-5244-aea2-3f8fad1ac9a6": {
+     "Name": "TBD",
+     "NewKey": "x",
+     "Status": "TBD",
+     "Type": "Box",
+     "Zone": "TBD"
+    },
+    "5a88a62d-803d-5895-b9ac-de3c32533c0c": {
+     "Elevation": "99.9",
+     "name": "lowercase key"
+    },
+    "30a7206b-01ee-5645-b0fa-5934dd91e543": {
+     "Elevation": "101.25",
+     "Name": "TBD",
+     "NewKey": "TBD",
+     "Status": "TBD",
+     "Type": "TBD",
+     "Zone": "TBD"
+    },
+    "e6d61c68-ba51-5129-8208-87a121796292": {
+     "Area": "12",
+     "Name": "Küche",
+     "Type": "Room"
+    },
+    "2b64a882-392a-5200-8b7d-b8d2c9b83329": {
+     "Area": "24.5",
+     "Name": "Büro",
+     "Type": "Room",
+     "Zone": "North"
+    },
+    "b01231a8-f010-5d69-b994-819dc715618b": {
+     "Floor": "OG1",
+     "Material": "Mauerwerk",
+     "Name": "Innenwand",
+     "Type": "Wall"
+    },
+    "1781608d-aee0-522f-a21d-6647bf8ec1db": {
+     "Floor": "EG",
+     "Material": "Beton C30/37",
+     "Name": "Außenwand",
+     "NewKey": "2.5",
+     "Status": "Done",
+     "Type": "TBD",
+     "Zone": "West"
+    },
+    "fa9cba69-dc40-54a7-af52-6ee0713b4eec": {
+     "Floor": "OG1",
+     "Name": "W-02",
+     "Status": "Rejected",
+     "Type": "Window",
+     "Zone": "south"
+    },
+    "2ab0818d-dd92-566b-a6c9-05bd975c05af": {
+     "Floor": "EG",
+     "Name": "W-01",
+     "NewKey": "5",
+     "Status": "TBD",
+     "Type": "Window",
+     "Zone": "TBD"
+    },
+    "ecf90a5a-02e2-578e-98cb-56830d33214d": {
+     "Floor": "EG",
+     "Name": "D-03 fire",
+     "Type": "Door",
+     "Zone": "North"
+    },
+    "97e58e66-c228-5d01-b1af-c56aa80ac7a7": {
+     "Floor": "OG1",
+     "Name": "TBD",
+     "NewKey": "TBD",
+     "Status": "Approved",
+     "Type": "door",
+     "Zone": "TBD"
+    },
+    "24221e51-aecb-59fd-b669-bf9cf0a34a4d": {
+     "Floor": "EG",
+     "Name": "D-01 edited",
+     "NewKey": "new A",
+     "Status": "TBD",
+     "Type": "Door",
+     "Zone": "North"
+    }
+   }
+  },
+  "import|only_selected": {
+   "options": {
+    "create_backup": false,
+    "create_missing_keys": true,
+    "update_empty": true,
+    "placeholder": "TBD",
+    "only_selected": true
+   },
+   "selection": [
+    "24221e51-aecb-59fd-b669-bf9cf0a34a4d",
+    "cadd5906-fd60-5244-aea2-3f8fad1ac9a6"
+   ],
+   "messages": [
+    "Import Complete!\n\nObjects updated: 6\nKeys created: 1\nKeys updated: 19\nKeys deleted: 0\nKeys skipped (not in selection): 10\n\nGUIDs not found: 2\n  - 00000000-0000-0000-0000-000000000001\n  - not-a-guid"
+   ],
+   "user_text": {
+    "baee6b4d-f685-56df-b2e6-c29e802a7e88": {
+     "Name": "Leading and trailing",
+     "Type": "  Padded  "
+    },
+    "a122d1de-919b-53f3-a29f-f9b5c8e09a99": {
+     "Type": "Furniture"
+    },
+    "cadd5906-fd60-5244-aea2-3f8fad1ac9a6": {
+     "Name": "TBD",
+     "NewKey": "x",
+     "Status": "TBD",
+     "Type": "Box",
+     "Zone": "TBD"
+    },
+    "5a88a62d-803d-5895-b9ac-de3c32533c0c": {
+     "Elevation": "99.9",
+     "name": "lowercase key"
+    },
+    "30a7206b-01ee-5645-b0fa-5934dd91e543": {
+     "Elevation": "101.25",
+     "Name": "TBD"
+    },
+    "e6d61c68-ba51-5129-8208-87a121796292": {
+     "Area": "12",
+     "Name": "Küche",
+     "Type": "Room"
+    },
+    "2b64a882-392a-5200-8b7d-b8d2c9b83329": {
+     "Area": "24.5",
+     "Name": "Büro",
+     "Type": "Room",
+     "Zone": "North"
+    },
+    "b01231a8-f010-5d69-b994-819dc715618b": {
+     "Floor": "OG1",
+     "Material": "Mauerwerk",
+     "Name": "Innenwand",
+     "Type": "Wall"
+    },
+    "1781608d-aee0-522f-a21d-6647bf8ec1db": {
+     "Floor": "EG",
+     "Material": "Beton C30/37",
+     "Name": "Außenwand",
+     "Type": "TBD"
+    },
+    "fa9cba69-dc40-54a7-af52-6ee0713b4eec": {
+     "Floor": "OG1",
+     "Name": "W-02",
+     "Status": "Rejected",
+     "Type": "Window",
+     "Zone": "south"
+    },
+    "2ab0818d-dd92-566b-a6c9-05bd975c05af": {
+     "Floor": "EG",
+     "Name": "W-01",
+     "Status": "TBD",
+     "Type": "Window"
+    },
+    "ecf90a5a-02e2-578e-98cb-56830d33214d": {
+     "Floor": "EG",
+     "Name": "D-03 fire",
+     "Type": "Door",
+     "Zone": "North"
+    },
+    "97e58e66-c228-5d01-b1af-c56aa80ac7a7": {
+     "Floor": "OG1",
+     "Name": "TBD",
+     "Status": "Approved",
+     "Type": "door",
+     "Zone": "TBD"
+    },
+    "24221e51-aecb-59fd-b669-bf9cf0a34a4d": {
+     "Floor": "EG",
+     "Name": "D-01 edited",
+     "NewKey": "new A",
+     "Status": "TBD",
+     "Type": "Door",
+     "Zone": "North"
+    }
+   }
+  },
+  "import|only_selected_none": {
+   "options": {
+    "create_backup": false,
+    "create_missing_keys": true,
+    "update_empty": false,
+    "placeholder": "",
+    "only_selected": true
+   },
+   "selection": [],
+   "messages": [
+    "No objects are selected.\n\nPlease select objects first if you want to use\n'Apply only to pre-selected objects' option."
+   ],
+   "user_text": {
+    "baee6b4d-f685-56df-b2e6-c29e802a7e88": {
+     "Name": "Leading and trailing",
+     "Type": "  Padded  "
+    },
+    "a122d1de-919b-53f3-a29f-f9b5c8e09a99": {
+     "Type": "Furniture"
+    },
+    "cadd5906-fd60-5244-aea2-3f8fad1ac9a6": {
+     "Name": "TBD",
+     "NewKey": "x",
+     "Status": "TBD",
+     "Type": "Box",
+     "Zone": "TBD"
+    },
+    "5a88a62d-803d-5895-b9ac-de3c32533c0c": {
+     "Elevation": "99.9",
+     "name": "lowercase key"
+    },
+    "30a7206b-01ee-5645-b0fa-5934dd91e543": {
+     "Elevation": "101.25",
+     "Name": "Survey A"
+    },
+    "e6d61c68-ba51-5129-8208-87a121796292": {
+     "Area": "12",
+     "Name": "Küche",
+     "Type": "Room"
+    },
+    "2b64a882-392a-5200-8b7d-b8d2c9b83329": {
+     "Area": "24.5",
+     "Name": "Büro",
+     "Type": "Room",
+     "Zone": "North"
+    },
+    "b01231a8-f010-5d69-b994-819dc715618b": {
+     "Floor": "OG1",
+     "Material": "Mauerwerk",
+     "Name": "Innenwand",
+     "Type": "Wall"
+    },
+    "1781608d-aee0-522f-a21d-6647bf8ec1db": {
+     "Floor": "EG",
+     "Material": "Beton C30/37",
+     "Name": "Außenwand",
+     "Type": "Wall"
+    },
+    "fa9cba69-dc40-54a7-af52-6ee0713b4eec": {
+     "Floor": "OG1",
+     "Name": "W-02",
+     "Status": "Rejected",
+     "Type": "Window",
+     "Zone": "south"
+    },
+    "2ab0818d-dd92-566b-a6c9-05bd975c05af": {
+     "Floor": "EG",
+     "Name": "W-01",
+     "Status": "Pending",
+     "Type": "Window"
+    },
+    "ecf90a5a-02e2-578e-98cb-56830d33214d": {
+     "Floor": "EG",
+     "Name": "D-03 fire",
+     "Type": "Door",
+     "Zone": "North"
+    },
+    "97e58e66-c228-5d01-b1af-c56aa80ac7a7": {
+     "Floor": "OG1",
+     "Name": "D-02",
+     "Status": "approved",
+     "Type": "door",
+     "Zone": "South"
+    },
+    "24221e51-aecb-59fd-b669-bf9cf0a34a4d": {
+     "Floor": "EG",
+     "Name": "D-01",
+     "Status": "Approved",
+     "Type": "Door",
+     "Zone": "North"
+    }
+   }
+  }
+ }
+}

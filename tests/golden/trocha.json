@@ -1,0 +1,256 @@
+{
+ "tool": "trocha",
+ "fixture": "terrain.3dm",
+ "python": "RoadTool/_core/geometry.py build_slab",
+ "generated": "2026-11-29",
+ "rhino": "8.37.26307.15001",
+ "notes": [
+  "Terrain: the fixture mesh. TrochaConfig(tolerance=document tolerance 0.001) with defaults unless named.",
+  "Volume and area of the slab: compare 1e-6 relative only if the C# pipeline reproduces the same Breps; otherwise WP-2G should agree a looser tolerance with Aksel.",
+  "State (RG_ROAD_* user strings, layers, undo) is document logic and is checked by WP-2G's smoke test, not here."
+ ],
+ "cases": {
+  "config_defaults": {
+   "tolerance": 0.001,
+   "sample_step": 2.0,
+   "fit_tol": 0.1,
+   "top_rise": 0.04,
+   "margin": 0.04,
+   "smooth_center": true,
+   "corner_radius": null,
+   "max_drift": null
+  },
+  "resolved_max_drift": [
+   0.001,
+   0.2,
+   0.5
+  ],
+  "problems|cl_s": [],
+  "stations|cl_s": [
+   38
+  ],
+  "slab|cl_s|w4.0|t0.25|smooth": {
+   "ok": true,
+   "flags": [],
+   "top_rise": 0.04120751111689211,
+   "thickness": 0.25,
+   "is_solid": true,
+   "faces": 6,
+   "edges": 12,
+   "area": 635.0167919350926,
+   "volume": 74.53051314323072,
+   "bbox": [
+    [
+     6.723969058142934,
+     6.419115192308834,
+     0.9249659302516438
+    ],
+    [
+     70.33951314500055,
+     31.99046150659376,
+     8.986480774599652
+    ]
+   ]
+  },
+  "slab|cl_s|w4.0|t0.25|raw": {
+   "ok": true,
+   "flags": [],
+   "top_rise": 0.04,
+   "thickness": 0.25,
+   "is_solid": true,
+   "faces": 6,
+   "edges": 12,
+   "area": 635.1214055076902,
+   "volume": 74.54307785602289,
+   "bbox": [
+    [
+     6.723969058142933,
+     6.41911425185515,
+     0.9238717052049371
+    ],
+    [
+     70.33950040649334,
+     31.99046178503014,
+     8.985414257494527
+    ]
+   ]
+  },
+  "slab|cl_s|w6.0|t0.4|smooth": {
+   "ok": true,
+   "flags": [],
+   "top_rise": 0.056829168956488825,
+   "thickness": 0.4,
+   "is_solid": true,
+   "faces": 6,
+   "edges": 12,
+   "area": 957.776088186449,
+   "volume": 178.82251706604734,
+   "bbox": [
+    [
+     6.0859535872144015,
+     5.62324961615664,
+     0.8032062350392342
+    ],
+    [
+     70.51530952358802,
+     32.9866872318625,
+     9.225888359022576
+    ]
+   ]
+  },
+  "problems|cl_tight": [
+   "Centerline turns back on itself at (31.2, 40.0) - the road twists there; fix the curve."
+  ],
+  "stations|cl_tight": [
+   24
+  ],
+  "slab|cl_tight|w4.0|t0.25|smooth": {
+   "ok": true,
+   "flags": [
+    "Bend tighter than half the road width at (29.5, 50.0), (30.9, 40.4) - the inner edge folds; widen the bend or narrow the road."
+   ],
+   "top_rise": 0.051602482632212135,
+   "thickness": 0.25,
+   "is_solid": true,
+   "faces": 6,
+   "edges": 12,
+   "area": 397.5306329907919,
+   "volume": 45.351626134131024,
+   "bbox": [
+    [
+     9.999999999999993,
+     37.84063150076969,
+     3.425205557997963
+    ],
+    [
+     45.282842712474604,
+     52.063214468398655,
+     10.189053887778476
+    ]
+   ]
+  },
+  "slab|cl_tight|w4.0|t0.25|raw": {
+   "ok": true,
+   "flags": [
+    "Centerline turns back on itself at (31.2, 40.0) - the road twists there; fix the curve."
+   ],
+   "top_rise": 0.07648267998730768,
+   "thickness": 0.25,
+   "is_solid": true,
+   "faces": 6,
+   "edges": 12,
+   "area": 399.76674963489324,
+   "volume": 45.549534012578036,
+   "bbox": [
+    [
+     9.999999999999996,
+     37.91687183560029,
+     3.450074894234069
+    ],
+    [
+     45.28284271247462,
+     52.26631385900605,
+     10.211770240819039
+    ]
+   ]
+  },
+  "slab|cl_tight|w6.0|t0.4|smooth": {
+   "ok": true,
+   "flags": [
+    "Bend tighter than half the road width at (29.5, 50.0), (30.9, 40.6) - the inner edge folds; widen the bend or narrow the road."
+   ],
+   "top_rise": 0.07406757493024047,
+   "thickness": 0.4,
+   "is_solid": true,
+   "faces": 6,
+   "edges": 12,
+   "area": 621.3840519982366,
+   "volume": 111.29399970833987,
+   "bbox": [
+    [
+     9.999999999999996,
+     36.77870791627451,
+     3.0727640420349425
+    ],
+    [
+     45.424264068711906,
+     53.089249907391434,
+     10.296735658971755
+    ]
+   ]
+  },
+  "problems|cl_loop": [],
+  "stations|cl_loop": [
+   29
+  ],
+  "slab|cl_loop|w4.0|t0.25|smooth": {
+   "ok": true,
+   "flags": [],
+   "top_rise": 0.04,
+   "thickness": 0.25,
+   "is_solid": true,
+   "faces": 6,
+   "edges": 12,
+   "area": 477.1619235541543,
+   "volume": 55.93196050425715,
+   "bbox": [
+    [
+     48.969677199779625,
+     31.00193626810662,
+     1.0711831610756741
+    ],
+    [
+     71.05553275113229,
+     53.03408148272628,
+     6.118549092313632
+    ]
+   ]
+  },
+  "slab|cl_loop|w4.0|t0.25|raw": {
+   "ok": true,
+   "flags": [],
+   "top_rise": 0.04,
+   "thickness": 0.25,
+   "is_solid": true,
+   "faces": 6,
+   "edges": 12,
+   "area": 477.2813542728908,
+   "volume": 55.946021419290844,
+   "bbox": [
+    [
+     48.96759224441323,
+     30.999776772869374,
+     1.0710222297919214
+    ],
+    [
+     71.05553223157187,
+     53.03624261469811,
+     6.1192704162223315
+    ]
+   ]
+  },
+  "slab|cl_loop|w6.0|t0.4|smooth": {
+   "ok": true,
+   "flags": [],
+   "top_rise": 0.04,
+   "thickness": 0.4,
+   "is_solid": true,
+   "faces": 6,
+   "edges": 12,
+   "area": 720.7332425050413,
+   "volume": 134.30798098319764,
+   "bbox": [
+    [
+     47.96556356385034,
+     30.001682571048242,
+     0.8469491881114741
+    ],
+    [
+     72.0886631919192,
+     54.05205129188263,
+     6.402963454186555
+    ]
+   ]
+  }
+ }
+}

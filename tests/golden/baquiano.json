@@ -1,0 +1,308 @@
+{
+ "tool": "baquiano",
+ "fixture": "userdata.3dm",
+ "python": "SearchData/Baquiano.py v0.7",
+ "generated": "2026-11-29",
+ "rhino": "8.37.26307.15001",
+ "notes": [
+  "Searches run over rs.AllObjects() (the 'All objects' scope); results keep that order.",
+  "matches_value itself is covered by RhinoGuire.Core.Tests (WP-1B)."
+ ],
+ "cases": {
+  "user_text_keys": [
+   "Area",
+   "Elevation",
+   "Floor",
+   "Material",
+   "Name",
+   "Status",
+   "Type",
+   "Zone",
+   "name"
+  ],
+  "all_objects": [
+   "baee6b4d-f685-56df-b2e6-c29e802a7e88",
+   "a122d1de-919b-53f3-a29f-f9b5c8e09a99",
+   "cadd5906-fd60-5244-aea2-3f8fad1ac9a6",
+   "5a88a62d-803d-5895-b9ac-de3c32533c0c",
+   "30a7206b-01ee-5645-b0fa-5934dd91e543",
+   "e6d61c68-ba51-5129-8208-87a121796292",
+   "2b64a882-392a-5200-8b7d-b8d2c9b83329",
+   "b01231a8-f010-5d69-b994-819dc715618b",
+   "1781608d-aee0-522f-a21d-6647bf8ec1db",
+   "fa9cba69-dc40-54a7-af52-6ee0713b4eec",
+   "2ab0818d-dd92-566b-a6c9-05bd975c05af",
+   "ecf90a5a-02e2-578e-98cb-56830d33214d",
+   "97e58e66-c228-5d01-b1af-c56aa80ac7a7",
+   "24221e51-aecb-59fd-b669-bf9cf0a34a4d"
+  ],
+  "search|type_contains_door": {
+   "includes": [
+    [
+     "Type",
+     "door",
+     "contains"
+    ]
+   ],
+   "excludes": [],
+   "results": [
+    "ecf90a5a-02e2-578e-98cb-56830d33214d",
+    "97e58e66-c228-5d01-b1af-c56aa80ac7a7",
+    "24221e51-aecb-59fd-b669-bf9cf0a34a4d"
+   ]
+  },
+  "search|type_equals_Door": {
+   "includes": [
+    [
+     "Type",
+     "Door",
+     "equals"
+    ]
+   ],
+   "excludes": [],
+   "results": [
+    "ecf90a5a-02e2-578e-98cb-56830d33214d",
+    "97e58e66-c228-5d01-b1af-c56aa80ac7a7",
+    "24221e51-aecb-59fd-b669-bf9cf0a34a4d"
+   ]
+  },
+  "search|name_starts_d": {
+   "includes": [
+    [
+     "Name",
+     "d-",
+     "starts_with"
+    ]
+   ],
+   "excludes": [],
+   "results": [
+    "ecf90a5a-02e2-578e-98cb-56830d33214d",
+    "97e58e66-c228-5d01-b1af-c56aa80ac7a7",
+    "24221e51-aecb-59fd-b669-bf9cf0a34a4d"
+   ]
+  },
+  "search|name_ends_01": {
+   "includes": [
+    [
+     "Name",
+     "01",
+     "ends_with"
+    ]
+   ],
+   "excludes": [],
+   "results": [
+    "2ab0818d-dd92-566b-a6c9-05bd975c05af",
+    "24221e51-aecb-59fd-b669-bf9cf0a34a4d"
+   ]
+  },
+  "search|floor_eg_not_door": {
+   "includes": [
+    [
+     "Floor",
+     "eg",
+     "equals"
+    ]
+   ],
+   "excludes": [
+    [
+     "Type",
+     "door",
+     "equals"
+    ]
+   ],
+   "results": [
+    "1781608d-aee0-522f-a21d-6647bf8ec1db",
+    "2ab0818d-dd92-566b-a6c9-05bd975c05af"
+   ]
+  },
+  "search|zone_not_north": {
+   "includes": [
+    [
+     "Zone",
+     "north",
+     "not_equals"
+    ]
+   ],
+   "excludes": [],
+   "results": [
+    "fa9cba69-dc40-54a7-af52-6ee0713b4eec",
+    "97e58e66-c228-5d01-b1af-c56aa80ac7a7"
+   ]
+  },
+  "search|status_not_contains_app": {
+   "includes": [
+    [
+     "Status",
+     "app",
+     "not_contains"
+    ]
+   ],
+   "excludes": [],
+   "results": [
+    "fa9cba69-dc40-54a7-af52-6ee0713b4eec",
+    "2ab0818d-dd92-566b-a6c9-05bd975c05af"
+   ]
+  },
+  "search|name_not_starts_w": {
+   "includes": [
+    [
+     "Name",
+     "w",
+     "not_starts_with"
+    ]
+   ],
+   "excludes": [],
+   "results": [
+    "baee6b4d-f685-56df-b2e6-c29e802a7e88",
+    "5a88a62d-803d-5895-b9ac-de3c32533c0c",
+    "30a7206b-01ee-5645-b0fa-5934dd91e543",
+    "e6d61c68-ba51-5129-8208-87a121796292",
+    "2b64a882-392a-5200-8b7d-b8d2c9b83329",
+    "b01231a8-f010-5d69-b994-819dc715618b",
+    "1781608d-aee0-522f-a21d-6647bf8ec1db",
+    "ecf90a5a-02e2-578e-98cb-56830d33214d",
+    "97e58e66-c228-5d01-b1af-c56aa80ac7a7",
+    "24221e51-aecb-59fd-b669-bf9cf0a34a4d"
+   ]
+  },
+  "search|name_not_ends_e": {
+   "includes": [
+    [
+     "Name",
+     "e",
+     "not_ends_with"
+    ]
+   ],
+   "excludes": [],
+   "results": [
+    "baee6b4d-f685-56df-b2e6-c29e802a7e88",
+    "5a88a62d-803d-5895-b9ac-de3c32533c0c",
+    "30a7206b-01ee-5645-b0fa-5934dd91e543",
+    "2b64a882-392a-5200-8b7d-b8d2c9b83329",
+    "b01231a8-f010-5d69-b994-819dc715618b",
+    "1781608d-aee0-522f-a21d-6647bf8ec1db",
+    "fa9cba69-dc40-54a7-af52-6ee0713b4eec",
+    "2ab0818d-dd92-566b-a6c9-05bd975c05af",
+    "97e58e66-c228-5d01-b1af-c56aa80ac7a7",
+    "24221e51-aecb-59fd-b669-bf9cf0a34a4d"
+   ]
+  },
+  "search|umlaut": {
+   "includes": [
+    [
+     "Name",
+     "AUSSEN",
+     "contains"
+    ]
+   ],
+   "excludes": [],
+   "results": []
+  },
+  "search|umlaut_exact": {
+   "includes": [
+    [
+     "Name",
+     "außenwand",
+     "equals"
+    ]
+   ],
+   "excludes": [],
+   "results": [
+    "1781608d-aee0-522f-a21d-6647bf8ec1db"
+   ]
+  },
+  "search|two_includes": {
+   "includes": [
+    [
+     "Type",
+     "window",
+     "equals"
+    ],
+    [
+     "Floor",
+     "og1",
+     "equals"
+    ]
+   ],
+   "excludes": [],
+   "results": [
+    "fa9cba69-dc40-54a7-af52-6ee0713b4eec"
+   ]
+  },
+  "search|exclude_any": {
+   "includes": [
+    [
+     "Type",
+     "o",
+     "contains"
+    ]
+   ],
+   "excludes": [
+    [
+     "Zone",
+     "south",
+     "equals"
+    ],
+    [
+     "Status",
+     "pending",
+     "equals"
+    ]
+   ],
+   "results": [
+    "e6d61c68-ba51-5129-8208-87a121796292",
+    "2b64a882-392a-5200-8b7d-b8d2c9b83329",
+    "ecf90a5a-02e2-578e-98cb-56830d33214d",
+    "24221e51-aecb-59fd-b669-bf9cf0a34a4d"
+   ]
+  },
+  "search|missing_key": {
+   "includes": [
+    [
+     "Nope",
+     "x",
+     "not_equals"
+    ]
+   ],
+   "excludes": [],
+   "results": []
+  },
+  "search|case_key": {
+   "includes": [
+    [
+     "name",
+     "lower",
+     "contains"
+    ]
+   ],
+   "excludes": [],
+   "results": [
+    "5a88a62d-803d-5895-b9ac-de3c32533c0c"
+   ]
+  },
+  "search|padded_value": {
+   "includes": [
+    [
+     "Type",
+     "padded",
+     "contains"
+    ]
+   ],
+   "excludes": [],
+   "results": [
+    "baee6b4d-f685-56df-b2e6-c29e802a7e88"
+   ]
+  },
+  "search|empty_status_equals": {
+   "includes": [
+    [
+     "Status",
+     "",
+     "equals"
+    ]
+   ],
+   "excludes": [],
+   "results": []
+  }
+ }
+}
