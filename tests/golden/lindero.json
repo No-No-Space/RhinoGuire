@@ -1,0 +1,2044 @@
+{
+ "tool": "lindero",
+ "fixture": "lindero_stack.3dm",
+ "python": "AreaMeasurer/Lindero.py v0.9.0",
+ "generated": "2026-11-29",
+ "rhino": "8.37.26307.15001",
+ "notes": [
+  "Object ids are deterministic (tools/parity/build_fixtures.py); results keyed by id are stable across rebuilds.",
+  "s1 selects: eg_nuf_a, eg_nuf_b, eg_vf_a, eg_nuf_ring, eg_vf_curve, eg_vf_hatch, og1_tf, og1_nuf_a.",
+  "Excel layouts (_xl_s1.._xl_s4) are not dumped yet: they write files; WP-2H-1 compares workbooks cell by cell."
+ ],
+ "cases": {
+  "layer_names": [
+   "Building",
+   "Building::EG 00",
+   "Building::EG 00::NUF 1",
+   "Building::EG 00::VF",
+   "Building::EG 00::_Hilfslinien",
+   "Building::OG 01",
+   "Building::OG 01::NUF 1",
+   "Building::OG 01::TF",
+   "Building::OG 01::Wohnen",
+   "Building::OG 01::Wohnen::NUF 2",
+   "Building::OG 02",
+   "Building::OG 02::NUF 1",
+   "Building::_TEXT",
+   "Context"
+  ],
+  "user_text_keys": [
+   "Nutzung",
+   "Raum"
+  ],
+  "unit_label": "m²",
+  "child_layers": [
+   "Building::EG 00",
+   "Building::OG 01",
+   "Building::OG 02",
+   "Building::_TEXT"
+  ],
+  "partition": {
+   "included": [
+    [
+     "Building::OG 02::NUF 1",
+     "OG 02",
+     "NUF 1"
+    ],
+    [
+     "Building::OG 02",
+     "OG 02",
+     "—"
+    ],
+    [
+     "Building::OG 01::NUF 1",
+     "OG 01",
+     "NUF 1"
+    ],
+    [
+     "Building::OG 01::Wohnen::NUF 2",
+     "OG 01",
+     "NUF 2"
+    ],
+    [
+     "Building::OG 01::TF",
+     "OG 01",
+     "TF"
+    ],
+    [
+     "Building::OG 01::Wohnen",
+     "OG 01",
+     "Wohnen"
+    ],
+    [
+     "Building::OG 01",
+     "OG 01",
+     "—"
+    ],
+    [
+     "Building::EG 00::NUF 1",
+     "EG 00",
+     "NUF 1"
+    ],
+    [
+     "Building::EG 00::VF",
+     "EG 00",
+     "VF"
+    ],
+    [
+     "Building::EG 00",
+     "EG 00",
+     "—"
+    ]
+   ],
+   "ignored": [
+    "Building::EG 00::_Hilfslinien",
+    "Building::_TEXT"
+   ]
+  },
+  "preview_hierarchy": {
+   "tree": {
+    "OG 02": {
+     "NUF 1": 1,
+     "—": 0
+    },
+    "OG 01": {
+     "NUF 1": 3,
+     "NUF 2": 1,
+     "TF": 1,
+     "Wohnen": 0,
+     "—": 1
+    },
+    "EG 00": {
+     "NUF 1": 3,
+     "VF": 3,
+     "—": 0
+    }
+   },
+   "ignored": [
+    "Building::EG 00::_Hilfslinien",
+    "Building::_TEXT"
+   ],
+   "parent_direct_objects": 1,
+   "total_objects": 13
+  },
+  "preview_hierarchy_no_prefix": {
+   "tree": {
+    "OG 02": {
+     "NUF 1": 1,
+     "—": 0
+    },
+    "OG 01": {
+     "NUF 1": 3,
+     "NUF 2": 1,
+     "TF": 1,
+     "Wohnen": 0,
+     "—": 1
+    },
+    "EG 00": {
+     "NUF 1": 3,
+     "VF": 3,
+     "_Hilfslinien": 1,
+     "—": 0
+    },
+    "_TEXT": {
+     "—": 1
+    }
+   },
+   "ignored": [],
+   "parent_direct_objects": 1,
+   "total_objects": 15
+  },
+  "footprint_area": {
+   "7340f62b-21c4-50a3-8726-2c1b23879412": 0,
+   "b7cd7fe1-2bf6-5fdf-8e93-0d3300de3f7a": 100.0,
+   "1a7c0534-895e-5066-a3b9-4014de898533": 4.0,
+   "e7e0b706-9c21-5860-a5ac-2655d53b39d7": 120.0,
+   "e669c636-31e3-5fdd-8c2e-d28d02cd4e9b": 16.0,
+   "8a2acdf2-18f0-5e93-a3df-d827c7e4a4fc": 64.0,
+   "75cee7b0-c77a-5e12-ad1c-00b6e096ce49": 36.0,
+   "3755e12b-f381-5a81-a530-3a3dfaab8177": 100.0,
+   "161b2993-1d3b-5df0-bbff-b2523be46d9b": 100.0,
+   "184aa541-422d-5db8-8d7c-6ebf30d01fab": 100.0,
+   "323e8662-3a51-54a7-b685-9cd06d1fd376": 2500.0,
+   "bbb9cce1-9822-5302-bd1f-70d2be4ffddc": 9.0,
+   "a98ec91c-651c-53af-aac3-a3a15d7c2f36": 20.0,
+   "c941c450-8de1-57ca-bb4b-6d7ea69191f5": 364.0,
+   "40c58e75-334e-52ed-8fab-24cdb32ff5e7": 50.0,
+   "3dca45db-1490-5fbe-9a67-6680acc7a091": 100.0,
+   "f5866292-a548-5ea1-86f3-ebbdc291515a": 100.0
+  },
+  "bottom_z": {
+   "7340f62b-21c4-50a3-8726-2c1b23879412": 0.0,
+   "b7cd7fe1-2bf6-5fdf-8e93-0d3300de3f7a": 0.0,
+   "1a7c0534-895e-5066-a3b9-4014de898533": 0.0,
+   "e7e0b706-9c21-5860-a5ac-2655d53b39d7": 6.0,
+   "e669c636-31e3-5fdd-8c2e-d28d02cd4e9b": 3.0,
+   "8a2acdf2-18f0-5e93-a3df-d827c7e4a4fc": 3.0,
+   "75cee7b0-c77a-5e12-ad1c-00b6e096ce49": 3.0,
+   "3755e12b-f381-5a81-a530-3a3dfaab8177": 9.0,
+   "161b2993-1d3b-5df0-bbff-b2523be46d9b": 3.2,
+   "184aa541-422d-5db8-8d7c-6ebf30d01fab": 3.0,
+   "323e8662-3a51-54a7-b685-9cd06d1fd376": 0.0,
+   "bbb9cce1-9822-5302-bd1f-70d2be4ffddc": 0.0,
+   "a98ec91c-651c-53af-aac3-a3a15d7c2f36": 0.0,
+   "c941c450-8de1-57ca-bb4b-6d7ea69191f5": 0.0,
+   "40c58e75-334e-52ed-8fab-24cdb32ff5e7": 0.0,
+   "3dca45db-1490-5fbe-9a67-6680acc7a091": 0.0,
+   "f5866292-a548-5ea1-86f3-ebbdc291515a": 0.0
+  },
+  "combined_area_eg_nuf": [
+   544.0,
+   true
+  ],
+  "combined_area_all_eg": [
+   608.0,
+   true
+  ],
+  "s1": {
+   "objects": [
+    {
+     "guid": "75cee7b0-c77a-5e12-ad1c-00b6e096ce49",
+     "name": "Technik",
+     "area": 36.0,
+     "layer": "Building::OG 01::TF"
+    },
+    {
+     "guid": "184aa541-422d-5db8-8d7c-6ebf30d01fab",
+     "name": "Büro 3",
+     "area": 100.0,
+     "layer": "Building::OG 01::NUF 1"
+    },
+    {
+     "guid": "bbb9cce1-9822-5302-bd1f-70d2be4ffddc",
+     "name": "Schacht",
+     "area": 9.0,
+     "layer": "Building::EG 00::VF"
+    },
+    {
+     "guid": "a98ec91c-651c-53af-aac3-a3a15d7c2f36",
+     "name": "Treppe",
+     "area": 20.0,
+     "layer": "Building::EG 00::VF"
+    },
+    {
+     "guid": "c941c450-8de1-57ca-bb4b-6d7ea69191f5",
+     "name": "Hof",
+     "area": 364.0,
+     "layer": "Building::EG 00::NUF 1"
+    },
+    {
+     "guid": "40c58e75-334e-52ed-8fab-24cdb32ff5e7",
+     "name": "Flur",
+     "area": 50.0,
+     "layer": "Building::EG 00::VF"
+    },
+    {
+     "guid": "3dca45db-1490-5fbe-9a67-6680acc7a091",
+     "name": "Büro 2",
+     "area": 100.0,
+     "layer": "Building::EG 00::NUF 1"
+    },
+    {
+     "guid": "f5866292-a548-5ea1-86f3-ebbdc291515a",
+     "name": "Büro 1",
+     "area": 100.0,
+     "layer": "Building::EG 00::NUF 1"
+    }
+   ],
+   "total": 759.0,
+   "union_ok": true,
+   "skipped": 0,
+   "layer_totals": [
+    {
+     "layer": "Building::OG 01::TF",
+     "area": 36.0
+    },
+    {
+     "layer": "Building::OG 01::NUF 1",
+     "area": 100.0
+    },
+    {
+     "layer": "Building::EG 00::VF",
+     "area": 79.0
+    },
+    {
+     "layer": "Building::EG 00::NUF 1",
+     "area": 544.0
+    }
+   ],
+   "z_warning": "Same elevation: 'TF' & 'NUF 1', 'VF' & 'NUF 1'. Cross-layer overlaps are not merged — use S3 for precise results."
+  },
+  "s2|Building": {
+   "objects": [
+    {
+     "guid": "1a7c0534-895e-5066-a3b9-4014de898533",
+     "name": "Parent",
+     "area": 4.0
+    }
+   ],
+   "total": 4.0,
+   "union_ok": true,
+   "skipped": 0
+  },
+  "s2|Building::EG 00": {
+   "objects": [],
+   "total": 0.0,
+   "union_ok": true,
+   "skipped": 0
+  },
+  "s2|Building::EG 00::NUF 1": {
+   "objects": [
+    {
+     "guid": "c941c450-8de1-57ca-bb4b-6d7ea69191f5",
+     "name": "Hof",
+     "area": 364.0
+    },
+    {
+     "guid": "3dca45db-1490-5fbe-9a67-6680acc7a091",
+     "name": "Büro 2",
+     "area": 100.0
+    },
+    {
+     "guid": "f5866292-a548-5ea1-86f3-ebbdc291515a",
+     "name": "Büro 1",
+     "area": 100.0
+    }
+   ],
+   "total": 544.0,
+   "union_ok": true,
+   "skipped": 0
+  },
+  "s2|Building::EG 00::VF": {
+   "objects": [
+    {
+     "guid": "bbb9cce1-9822-5302-bd1f-70d2be4ffddc",
+     "name": "Schacht",
+     "area": 9.0
+    },
+    {
+     "guid": "a98ec91c-651c-53af-aac3-a3a15d7c2f36",
+     "name": "Treppe",
+     "area": 20.0
+    },
+    {
+     "guid": "40c58e75-334e-52ed-8fab-24cdb32ff5e7",
+     "name": "Flur",
+     "area": 50.0
+    }
+   ],
+   "total": 79.0,
+   "union_ok": true,
+   "skipped": 0
+  },
+  "s2|Building::EG 00::_Hilfslinien": {
+   "objects": [
+    {
+     "guid": "323e8662-3a51-54a7-b685-9cd06d1fd376",
+     "name": "IGNORED",
+     "area": 2500.0
+    }
+   ],
+   "total": 2500.0,
+   "union_ok": true,
+   "skipped": 0
+  },
+  "s2|Building::OG 01": {
+   "objects": [
+    {
+     "guid": "e669c636-31e3-5fdd-8c2e-d28d02cd4e9b",
+     "name": "Lager",
+     "area": 16.0
+    }
+   ],
+   "total": 16.0,
+   "union_ok": true,
+   "skipped": 0
+  },
+  "s2|Building::OG 01::NUF 1": {
+   "objects": [
+    {
+     "guid": "3755e12b-f381-5a81-a530-3a3dfaab8177",
+     "name": "Galerie",
+     "area": 100.0
+    },
+    {
+     "guid": "161b2993-1d3b-5df0-bbff-b2523be46d9b",
+     "name": "Büro 4",
+     "area": 100.0
+    },
+    {
+     "guid": "184aa541-422d-5db8-8d7c-6ebf30d01fab",
+     "name": "Büro 3",
+     "area": 100.0
+    }
+   ],
+   "total": 250.0,
+   "union_ok": true,
+   "skipped": 0
+  },
+  "s2|Building::OG 01::TF": {
+   "objects": [
+    {
+     "guid": "75cee7b0-c77a-5e12-ad1c-00b6e096ce49",
+     "name": "Technik",
+     "area": 36.0
+    }
+   ],
+   "total": 36.0,
+   "union_ok": true,
+   "skipped": 0
+  },
+  "s2|Building::OG 01::Wohnen": {
+   "objects": [],
+   "total": 0.0,
+   "union_ok": true,
+   "skipped": 0
+  },
+  "s2|Building::OG 01::Wohnen::NUF 2": {
+   "objects": [
+    {
+     "guid": "8a2acdf2-18f0-5e93-a3df-d827c7e4a4fc",
+     "name": "Wohnen 1",
+     "area": 64.0
+    }
+   ],
+   "total": 64.0,
+   "union_ok": true,
+   "skipped": 0
+  },
+  "s2|Building::OG 02": {
+   "objects": [],
+   "total": 0.0,
+   "union_ok": true,
+   "skipped": 0
+  },
+  "s2|Building::OG 02::NUF 1": {
+   "objects": [
+    {
+     "guid": "e7e0b706-9c21-5860-a5ac-2655d53b39d7",
+     "name": "e7e0b706…",
+     "area": 120.0
+    }
+   ],
+   "total": 120.0,
+   "union_ok": true,
+   "skipped": 0
+  },
+  "s2|Building::_TEXT": {
+   "objects": [
+    {
+     "guid": "7340f62b-21c4-50a3-8726-2c1b23879412",
+     "name": "7340f62b…",
+     "area": 0
+    }
+   ],
+   "total": 0.0,
+   "union_ok": true,
+   "skipped": 1
+  },
+  "s2|Building::OG 01::NUF 1|ztol0.1": {
+   "objects": [
+    {
+     "guid": "3755e12b-f381-5a81-a530-3a3dfaab8177",
+     "name": "Galerie",
+     "area": 100.0
+    },
+    {
+     "guid": "161b2993-1d3b-5df0-bbff-b2523be46d9b",
+     "name": "Büro 4",
+     "area": 100.0
+    },
+    {
+     "guid": "184aa541-422d-5db8-8d7c-6ebf30d01fab",
+     "name": "Büro 3",
+     "area": 100.0
+    }
+   ],
+   "total": 300.0,
+   "union_ok": true,
+   "skipped": 0
+  },
+  "s3": {
+   "levels": {
+    "OG 02": {
+     "objects": [
+      {
+       "guid": "e7e0b706-9c21-5860-a5ac-2655d53b39d7",
+       "name": "e7e0b706…",
+       "category": "NUF 1",
+       "area": 120.0
+      }
+     ],
+     "category_totals": {
+      "NUF 1": 120.0
+     },
+     "total": 120.0,
+     "union_ok": true,
+     "skipped": 0,
+     "warnings": []
+    },
+    "OG 01": {
+     "objects": [
+      {
+       "guid": "3755e12b-f381-5a81-a530-3a3dfaab8177",
+       "name": "Galerie",
+       "category": "NUF 1",
+       "area": 100.0
+      },
+      {
+       "guid": "161b2993-1d3b-5df0-bbff-b2523be46d9b",
+       "name": "Büro 4",
+       "category": "NUF 1",
+       "area": 100.0
+      },
+      {
+       "guid": "184aa541-422d-5db8-8d7c-6ebf30d01fab",
+       "name": "Büro 3",
+       "category": "NUF 1",
+       "area": 100.0
+      },
+      {
+       "guid": "8a2acdf2-18f0-5e93-a3df-d827c7e4a4fc",
+       "name": "Wohnen 1",
+       "category": "NUF 2",
+       "area": 64.0
+      },
+      {
+       "guid": "75cee7b0-c77a-5e12-ad1c-00b6e096ce49",
+       "name": "Technik",
+       "category": "TF",
+       "area": 36.0
+      },
+      {
+       "guid": "e669c636-31e3-5fdd-8c2e-d28d02cd4e9b",
+       "name": "Lager",
+       "category": "—",
+       "area": 16.0
+      }
+     ],
+     "category_totals": {
+      "NUF 1": 250.0,
+      "NUF 2": 64.0,
+      "TF": 36.0,
+      "—": 16.0
+     },
+     "total": 366.0,
+     "union_ok": true,
+     "skipped": 0,
+     "warnings": [
+      "1 object(s) directly on the level layer (category '—')"
+     ]
+    },
+    "EG 00": {
+     "objects": [
+      {
+       "guid": "c941c450-8de1-57ca-bb4b-6d7ea69191f5",
+       "name": "Hof",
+       "category": "NUF 1",
+       "area": 364.0
+      },
+      {
+       "guid": "3dca45db-1490-5fbe-9a67-6680acc7a091",
+       "name": "Büro 2",
+       "category": "NUF 1",
+       "area": 100.0
+      },
+      {
+       "guid": "f5866292-a548-5ea1-86f3-ebbdc291515a",
+       "name": "Büro 1",
+       "category": "NUF 1",
+       "area": 100.0
+      },
+      {
+       "guid": "bbb9cce1-9822-5302-bd1f-70d2be4ffddc",
+       "name": "Schacht",
+       "category": "VF",
+       "area": 9.0
+      },
+      {
+       "guid": "a98ec91c-651c-53af-aac3-a3a15d7c2f36",
+       "name": "Treppe",
+       "category": "VF",
+       "area": 20.0
+      },
+      {
+       "guid": "40c58e75-334e-52ed-8fab-24cdb32ff5e7",
+       "name": "Flur",
+       "category": "VF",
+       "area": 50.0
+      }
+     ],
+     "category_totals": {
+      "NUF 1": 544.0,
+      "VF": 79.0
+     },
+     "total": 608.0,
+     "union_ok": true,
+     "skipped": 0,
+     "warnings": [
+      "Cross-category overlap: 15.0000 — categories share footprint area on this level"
+     ]
+    }
+   },
+   "overall_total": 1094.0,
+   "category_overall": {
+    "NUF 1": 914.0,
+    "NUF 2": 64.0,
+    "TF": 36.0,
+    "—": 16.0,
+    "VF": 79.0
+   },
+   "layer_info": {
+    "included": [
+     [
+      "Building::OG 02::NUF 1",
+      "OG 02",
+      "NUF 1"
+     ],
+     [
+      "Building::OG 02",
+      "OG 02",
+      "—"
+     ],
+     [
+      "Building::OG 01::NUF 1",
+      "OG 01",
+      "NUF 1"
+     ],
+     [
+      "Building::OG 01::Wohnen::NUF 2",
+      "OG 01",
+      "NUF 2"
+     ],
+     [
+      "Building::OG 01::TF",
+      "OG 01",
+      "TF"
+     ],
+     [
+      "Building::OG 01::Wohnen",
+      "OG 01",
+      "Wohnen"
+     ],
+     [
+      "Building::OG 01",
+      "OG 01",
+      "—"
+     ],
+     [
+      "Building::EG 00::NUF 1",
+      "EG 00",
+      "NUF 1"
+     ],
+     [
+      "Building::EG 00::VF",
+      "EG 00",
+      "VF"
+     ],
+     [
+      "Building::EG 00",
+      "EG 00",
+      "—"
+     ]
+    ],
+    "ignored": [
+     "Building::EG 00::_Hilfslinien",
+     "Building::_TEXT"
+    ],
+    "parent_direct_objects": 1
+   },
+   "warnings": [
+    "[!] 1 object(s) directly on the parent layer are not measured"
+   ]
+  },
+  "s3|ztol0.1": {
+   "levels": {
+    "OG 02": {
+     "objects": [
+      {
+       "guid": "e7e0b706-9c21-5860-a5ac-2655d53b39d7",
+       "name": "e7e0b706…",
+       "category": "NUF 1",
+       "area": 120.0
+      }
+     ],
+     "category_totals": {
+      "NUF 1": 120.0
+     },
+     "total": 120.0,
+     "union_ok": true,
+     "skipped": 0,
+     "warnings": []
+    },
+    "OG 01": {
+     "objects": [
+      {
+       "guid": "3755e12b-f381-5a81-a530-3a3dfaab8177",
+       "name": "Galerie",
+       "category": "NUF 1",
+       "area": 100.0
+      },
+      {
+       "guid": "161b2993-1d3b-5df0-bbff-b2523be46d9b",
+       "name": "Büro 4",
+       "category": "NUF 1",
+       "area": 100.0
+      },
+      {
+       "guid": "184aa541-422d-5db8-8d7c-6ebf30d01fab",
+       "name": "Büro 3",
+       "category": "NUF 1",
+       "area": 100.0
+      },
+      {
+       "guid": "8a2acdf2-18f0-5e93-a3df-d827c7e4a4fc",
+       "name": "Wohnen 1",
+       "category": "NUF 2",
+       "area": 64.0
+      },
+      {
+       "guid": "75cee7b0-c77a-5e12-ad1c-00b6e096ce49",
+       "name": "Technik",
+       "category": "TF",
+       "area": 36.0
+      },
+      {
+       "guid": "e669c636-31e3-5fdd-8c2e-d28d02cd4e9b",
+       "name": "Lager",
+       "category": "—",
+       "area": 16.0
+      }
+     ],
+     "category_totals": {
+      "NUF 1": 300.0,
+      "NUF 2": 64.0,
+      "TF": 36.0,
+      "—": 16.0
+     },
+     "total": 416.0,
+     "union_ok": true,
+     "skipped": 0,
+     "warnings": [
+      "1 object(s) directly on the level layer (category '—')"
+     ]
+    },
+    "EG 00": {
+     "objects": [
+      {
+       "guid": "c941c450-8de1-57ca-bb4b-6d7ea69191f5",
+       "name": "Hof",
+       "category": "NUF 1",
+       "area": 364.0
+      },
+      {
+       "guid": "3dca45db-1490-5fbe-9a67-6680acc7a091",
+       "name": "Büro 2",
+       "category": "NUF 1",
+       "area": 100.0
+      },
+      {
+       "guid": "f5866292-a548-5ea1-86f3-ebbdc291515a",
+       "name": "Büro 1",
+       "category": "NUF 1",
+       "area": 100.0
+      },
+      {
+       "guid": "bbb9cce1-9822-5302-bd1f-70d2be4ffddc",
+       "name": "Schacht",
+       "category": "VF",
+       "area": 9.0
+      },
+      {
+       "guid": "a98ec91c-651c-53af-aac3-a3a15d7c2f36",
+       "name": "Treppe",
+       "category": "VF",
+       "area": 20.0
+      },
+      {
+       "guid": "40c58e75-334e-52ed-8fab-24cdb32ff5e7",
+       "name": "Flur",
+       "category": "VF",
+       "area": 50.0
+      }
+     ],
+     "category_totals": {
+      "NUF 1": 544.0,
+      "VF": 79.0
+     },
+     "total": 608.0,
+     "union_ok": true,
+     "skipped": 0,
+     "warnings": [
+      "Cross-category overlap: 15.0000 — categories share footprint area on this level"
+     ]
+    }
+   },
+   "overall_total": 1144.0,
+   "category_overall": {
+    "NUF 1": 964.0,
+    "NUF 2": 64.0,
+    "TF": 36.0,
+    "—": 16.0,
+    "VF": 79.0
+   },
+   "layer_info": {
+    "included": [
+     [
+      "Building::OG 02::NUF 1",
+      "OG 02",
+      "NUF 1"
+     ],
+     [
+      "Building::OG 02",
+      "OG 02",
+      "—"
+     ],
+     [
+      "Building::OG 01::NUF 1",
+      "OG 01",
+      "NUF 1"
+     ],
+     [
+      "Building::OG 01::Wohnen::NUF 2",
+      "OG 01",
+      "NUF 2"
+     ],
+     [
+      "Building::OG 01::TF",
+      "OG 01",
+      "TF"
+     ],
+     [
+      "Building::OG 01::Wohnen",
+      "OG 01",
+      "Wohnen"
+     ],
+     [
+      "Building::OG 01",
+      "OG 01",
+      "—"
+     ],
+     [
+      "Building::EG 00::NUF 1",
+      "EG 00",
+      "NUF 1"
+     ],
+     [
+      "Building::EG 00::VF",
+      "EG 00",
+      "VF"
+     ],
+     [
+      "Building::EG 00",
+      "EG 00",
+      "—"
+     ]
+    ],
+    "ignored": [
+     "Building::EG 00::_Hilfslinien",
+     "Building::_TEXT"
+    ],
+    "parent_direct_objects": 1
+   },
+   "warnings": [
+    "[!] 1 object(s) directly on the parent layer are not measured"
+   ]
+  },
+  "s3|no_prefix": {
+   "levels": {
+    "OG 02": {
+     "objects": [
+      {
+       "guid": "e7e0b706-9c21-5860-a5ac-2655d53b39d7",
+       "name": "e7e0b706…",
+       "category": "NUF 1",
+       "area": 120.0
+      }
+     ],
+     "category_totals": {
+      "NUF 1": 120.0
+     },
+     "total": 120.0,
+     "union_ok": true,
+     "skipped": 0,
+     "warnings": []
+    },
+    "OG 01": {
+     "objects": [
+      {
+       "guid": "3755e12b-f381-5a81-a530-3a3dfaab8177",
+       "name": "Office",
+       "category": "NUF 1",
+       "area": 100.0
+      },
+      {
+       "guid": "161b2993-1d3b-5df0-bbff-b2523be46d9b",
+       "name": "Office",
+       "category": "NUF 1",
+       "area": 100.0
+      },
+      {
+       "guid": "184aa541-422d-5db8-8d7c-6ebf30d01fab",
+       "name": "Office",
+       "category": "NUF 1",
+       "area": 100.0
+      },
+      {
+       "guid": "8a2acdf2-18f0-5e93-a3df-d827c7e4a4fc",
+       "name": "Living",
+       "category": "NUF 2",
+       "area": 64.0
+      },
+      {
+       "guid": "75cee7b0-c77a-5e12-ad1c-00b6e096ce49",
+       "name": "75cee7b0…",
+       "category": "TF",
+       "area": 36.0
+      },
+      {
+       "guid": "e669c636-31e3-5fdd-8c2e-d28d02cd4e9b",
+       "name": "Storage",
+       "category": "—",
+       "area": 16.0
+      }
+     ],
+     "category_totals": {
+      "NUF 1": 250.0,
+      "NUF 2": 64.0,
+      "TF": 36.0,
+      "—": 16.0
+     },
+     "total": 366.0,
+     "union_ok": true,
+     "skipped": 0,
+     "warnings": [
+      "1 object(s) directly on the level layer (category '—')"
+     ]
+    },
+    "EG 00": {
+     "objects": [
+      {
+       "guid": "c941c450-8de1-57ca-bb4b-6d7ea69191f5",
+       "name": "Office",
+       "category": "NUF 1",
+       "area": 364.0
+      },
+      {
+       "guid": "3dca45db-1490-5fbe-9a67-6680acc7a091",
+       "name": "Office",
+       "category": "NUF 1",
+       "area": 100.0
+      },
+      {
+       "guid": "f5866292-a548-5ea1-86f3-ebbdc291515a",
+       "name": "Office",
+       "category": "NUF 1",
+       "area": 100.0
+      },
+      {
+       "guid": "bbb9cce1-9822-5302-bd1f-70d2be4ffddc",
+       "name": "bbb9cce1…",
+       "category": "VF",
+       "area": 9.0
+      },
+      {
+       "guid": "a98ec91c-651c-53af-aac3-a3a15d7c2f36",
+       "name": "Circulation",
+       "category": "VF",
+       "area": 20.0
+      },
+      {
+       "guid": "40c58e75-334e-52ed-8fab-24cdb32ff5e7",
+       "name": "Circulation",
+       "category": "VF",
+       "area": 50.0
+      },
+      {
+       "guid": "323e8662-3a51-54a7-b685-9cd06d1fd376",
+       "name": "Ignored",
+       "category": "_Hilfslinien",
+       "area": 2500.0
+      }
+     ],
+     "category_totals": {
+      "NUF 1": 544.0,
+      "VF": 79.0,
+      "_Hilfslinien": 2500.0
+     },
+     "total": 2500.0000000000005,
+     "union_ok": true,
+     "skipped": 0,
+     "warnings": [
+      "Cross-category overlap: 623.0000 — categories share footprint area on this level"
+     ]
+    },
+    "_TEXT": {
+     "objects": [
+      {
+       "guid": "7340f62b-21c4-50a3-8726-2c1b23879412",
+       "name": "7340f62b…",
+       "category": "—",
+       "area": 0
+      }
+     ],
+     "category_totals": {
+      "—": 0.0
+     },
+     "total": 0.0,
+     "union_ok": true,
+     "skipped": 1,
+     "warnings": [
+      "1 object(s) directly on the level layer (category '—')"
+     ]
+    }
+   },
+   "overall_total": 2986.0000000000005,
+   "category_overall": {
+    "NUF 1": 914.0,
+    "NUF 2": 64.0,
+    "TF": 36.0,
+    "—": 16.0,
+    "VF": 79.0,
+    "_Hilfslinien": 2500.0
+   },
+   "layer_info": {
+    "included": [
+     [
+      "Building::OG 02::NUF 1",
+      "OG 02",
+      "NUF 1"
+     ],
+     [
+      "Building::OG 02",
+      "OG 02",
+      "—"
+     ],
+     [
+      "Building::OG 01::NUF 1",
+      "OG 01",
+      "NUF 1"
+     ],
+     [
+      "Building::OG 01::Wohnen::NUF 2",
+      "OG 01",
+      "NUF 2"
+     ],
+     [
+      "Building::OG 01::TF",
+      "OG 01",
+      "TF"
+     ],
+     [
+      "Building::OG 01::Wohnen",
+      "OG 01",
+      "Wohnen"
+     ],
+     [
+      "Building::OG 01",
+      "OG 01",
+      "—"
+     ],
+     [
+      "Building::EG 00::NUF 1",
+      "EG 00",
+      "NUF 1"
+     ],
+     [
+      "Building::EG 00::VF",
+      "EG 00",
+      "VF"
+     ],
+     [
+      "Building::EG 00::_Hilfslinien",
+      "EG 00",
+      "_Hilfslinien"
+     ],
+     [
+      "Building::EG 00",
+      "EG 00",
+      "—"
+     ],
+     [
+      "Building::_TEXT",
+      "_TEXT",
+      "—"
+     ]
+    ],
+    "ignored": [],
+    "parent_direct_objects": 1
+   },
+   "warnings": [
+    "[!] 1 object(s) directly on the parent layer are not measured"
+   ]
+  },
+  "s3|missing_parent": {
+   "error": "ValueError: Nope does not exist in LayerTable"
+  },
+  "s4|layer1_nutzung": {
+   "tree": {
+    "EG 00": {
+     "area": 623.0,
+     "children": {
+      "Circulation": {
+       "area": 70.0,
+       "children": {}
+      },
+      "Office": {
+       "area": 544.0,
+       "children": {}
+      },
+      "—": {
+       "area": 9.0,
+       "children": {}
+      }
+     }
+    },
+    "OG 01": {
+     "area": 366.0,
+     "children": {
+      "Living": {
+       "area": 64.0,
+       "children": {}
+      },
+      "Office": {
+       "area": 250.0,
+       "children": {}
+      },
+      "Storage": {
+       "area": 16.0,
+       "children": {}
+      },
+      "—": {
+       "area": 36.0,
+       "children": {}
+      }
+     }
+    },
+    "OG 02": {
+     "area": 120.0,
+     "children": {
+      "—": {
+       "area": 120.0,
+       "children": {}
+      }
+     }
+    }
+   },
+   "overall_total": 1109.0,
+   "warnings": [],
+   "layer_info": {
+    "included": [
+     [
+      "Building::OG 02::NUF 1",
+      "OG 02",
+      "NUF 1"
+     ],
+     [
+      "Building::OG 02",
+      "OG 02",
+      "—"
+     ],
+     [
+      "Building::OG 01::NUF 1",
+      "OG 01",
+      "NUF 1"
+     ],
+     [
+      "Building::OG 01::Wohnen::NUF 2",
+      "OG 01",
+      "NUF 2"
+     ],
+     [
+      "Building::OG 01::TF",
+      "OG 01",
+      "TF"
+     ],
+     [
+      "Building::OG 01::Wohnen",
+      "OG 01",
+      "Wohnen"
+     ],
+     [
+      "Building::OG 01",
+      "OG 01",
+      "—"
+     ],
+     [
+      "Building::EG 00::NUF 1",
+      "EG 00",
+      "NUF 1"
+     ],
+     [
+      "Building::EG 00::VF",
+      "EG 00",
+      "VF"
+     ],
+     [
+      "Building::EG 00",
+      "EG 00",
+      "—"
+     ]
+    ],
+    "ignored": [
+     "Building::EG 00::_Hilfslinien",
+     "Building::_TEXT"
+    ],
+    "parent_direct_objects": 1
+   },
+   "objects": [
+    {
+     "guid": "e7e0b706-9c21-5860-a5ac-2655d53b39d7",
+     "area": 120.0
+    },
+    {
+     "guid": "3755e12b-f381-5a81-a530-3a3dfaab8177",
+     "area": 100.0
+    },
+    {
+     "guid": "161b2993-1d3b-5df0-bbff-b2523be46d9b",
+     "area": 100.0
+    },
+    {
+     "guid": "184aa541-422d-5db8-8d7c-6ebf30d01fab",
+     "area": 100.0
+    },
+    {
+     "guid": "8a2acdf2-18f0-5e93-a3df-d827c7e4a4fc",
+     "area": 64.0
+    },
+    {
+     "guid": "75cee7b0-c77a-5e12-ad1c-00b6e096ce49",
+     "area": 36.0
+    },
+    {
+     "guid": "e669c636-31e3-5fdd-8c2e-d28d02cd4e9b",
+     "area": 16.0
+    },
+    {
+     "guid": "c941c450-8de1-57ca-bb4b-6d7ea69191f5",
+     "area": 364.0
+    },
+    {
+     "guid": "3dca45db-1490-5fbe-9a67-6680acc7a091",
+     "area": 100.0
+    },
+    {
+     "guid": "f5866292-a548-5ea1-86f3-ebbdc291515a",
+     "area": 100.0
+    },
+    {
+     "guid": "bbb9cce1-9822-5302-bd1f-70d2be4ffddc",
+     "area": 9.0
+    },
+    {
+     "guid": "a98ec91c-651c-53af-aac3-a3a15d7c2f36",
+     "area": 20.0
+    },
+    {
+     "guid": "40c58e75-334e-52ed-8fab-24cdb32ff5e7",
+     "area": 50.0
+    }
+   ]
+  },
+  "s4|level_category": {
+   "tree": {
+    "EG 00": {
+     "area": 623.0,
+     "children": {
+      "NUF 1": {
+       "area": 544.0,
+       "children": {}
+      },
+      "VF": {
+       "area": 79.0,
+       "children": {}
+      }
+     }
+    },
+    "OG 01": {
+     "area": 366.0,
+     "children": {
+      "NUF 1": {
+       "area": 250.0,
+       "children": {}
+      },
+      "NUF 2": {
+       "area": 64.0,
+       "children": {}
+      },
+      "TF": {
+       "area": 36.0,
+       "children": {}
+      },
+      "—": {
+       "area": 16.0,
+       "children": {}
+      }
+     }
+    },
+    "OG 02": {
+     "area": 120.0,
+     "children": {
+      "NUF 1": {
+       "area": 120.0,
+       "children": {}
+      }
+     }
+    }
+   },
+   "overall_total": 1109.0,
+   "warnings": [],
+   "layer_info": {
+    "included": [
+     [
+      "Building::OG 02::NUF 1",
+      "OG 02",
+      "NUF 1"
+     ],
+     [
+      "Building::OG 02",
+      "OG 02",
+      "—"
+     ],
+     [
+      "Building::OG 01::NUF 1",
+      "OG 01",
+      "NUF 1"
+     ],
+     [
+      "Building::OG 01::Wohnen::NUF 2",
+      "OG 01",
+      "NUF 2"
+     ],
+     [
+      "Building::OG 01::TF",
+      "OG 01",
+      "TF"
+     ],
+     [
+      "Building::OG 01::Wohnen",
+      "OG 01",
+      "Wohnen"
+     ],
+     [
+      "Building::OG 01",
+      "OG 01",
+      "—"
+     ],
+     [
+      "Building::EG 00::NUF 1",
+      "EG 00",
+      "NUF 1"
+     ],
+     [
+      "Building::EG 00::VF",
+      "EG 00",
+      "VF"
+     ],
+     [
+      "Building::EG 00",
+      "EG 00",
+      "—"
+     ]
+    ],
+    "ignored": [
+     "Building::EG 00::_Hilfslinien",
+     "Building::_TEXT"
+    ],
+    "parent_direct_objects": 1
+   },
+   "objects": [
+    {
+     "guid": "e7e0b706-9c21-5860-a5ac-2655d53b39d7",
+     "area": 120.0
+    },
+    {
+     "guid": "3755e12b-f381-5a81-a530-3a3dfaab8177",
+     "area": 100.0
+    },
+    {
+     "guid": "161b2993-1d3b-5df0-bbff-b2523be46d9b",
+     "area": 100.0
+    },
+    {
+     "guid": "184aa541-422d-5db8-8d7c-6ebf30d01fab",
+     "area": 100.0
+    },
+    {
+     "guid": "8a2acdf2-18f0-5e93-a3df-d827c7e4a4fc",
+     "area": 64.0
+    },
+    {
+     "guid": "75cee7b0-c77a-5e12-ad1c-00b6e096ce49",
+     "area": 36.0
+    },
+    {
+     "guid": "e669c636-31e3-5fdd-8c2e-d28d02cd4e9b",
+     "area": 16.0
+    },
+    {
+     "guid": "c941c450-8de1-57ca-bb4b-6d7ea69191f5",
+     "area": 364.0
+    },
+    {
+     "guid": "3dca45db-1490-5fbe-9a67-6680acc7a091",
+     "area": 100.0
+    },
+    {
+     "guid": "f5866292-a548-5ea1-86f3-ebbdc291515a",
+     "area": 100.0
+    },
+    {
+     "guid": "bbb9cce1-9822-5302-bd1f-70d2be4ffddc",
+     "area": 9.0
+    },
+    {
+     "guid": "a98ec91c-651c-53af-aac3-a3a15d7c2f36",
+     "area": 20.0
+    },
+    {
+     "guid": "40c58e75-334e-52ed-8fab-24cdb32ff5e7",
+     "area": 50.0
+    }
+   ]
+  },
+  "s4|raum": {
+   "tree": {
+    "Büro 1": {
+     "area": 100.0,
+     "children": {}
+    },
+    "Büro 2": {
+     "area": 100.0,
+     "children": {}
+    },
+    "Büro 3": {
+     "area": 100.0,
+     "children": {}
+    },
+    "Büro 4": {
+     "area": 100.0,
+     "children": {}
+    },
+    "Flur": {
+     "area": 50.0,
+     "children": {}
+    },
+    "Galerie": {
+     "area": 100.0,
+     "children": {}
+    },
+    "Hof": {
+     "area": 364.0,
+     "children": {}
+    },
+    "Lager": {
+     "area": 16.0,
+     "children": {}
+    },
+    "Schacht": {
+     "area": 9.0,
+     "children": {}
+    },
+    "Technik": {
+     "area": 36.0,
+     "children": {}
+    },
+    "Treppe": {
+     "area": 20.0,
+     "children": {}
+    },
+    "Wohnen 1": {
+     "area": 64.0,
+     "children": {}
+    },
+    "—": {
+     "area": 120.0,
+     "children": {}
+    }
+   },
+   "overall_total": 1179.0,
+   "warnings": [],
+   "layer_info": {
+    "included": [
+     [
+      "Building::OG 02::NUF 1",
+      "OG 02",
+      "NUF 1"
+     ],
+     [
+      "Building::OG 02",
+      "OG 02",
+      "—"
+     ],
+     [
+      "Building::OG 01::NUF 1",
+      "OG 01",
+      "NUF 1"
+     ],
+     [
+      "Building::OG 01::Wohnen::NUF 2",
+      "OG 01",
+      "NUF 2"
+     ],
+     [
+      "Building::OG 01::TF",
+      "OG 01",
+      "TF"
+     ],
+     [
+      "Building::OG 01::Wohnen",
+      "OG 01",
+      "Wohnen"
+     ],
+     [
+      "Building::OG 01",
+      "OG 01",
+      "—"
+     ],
+     [
+      "Building::EG 00::NUF 1",
+      "EG 00",
+      "NUF 1"
+     ],
+     [
+      "Building::EG 00::VF",
+      "EG 00",
+      "VF"
+     ],
+     [
+      "Building::EG 00",
+      "EG 00",
+      "—"
+     ]
+    ],
+    "ignored": [
+     "Building::EG 00::_Hilfslinien",
+     "Building::_TEXT"
+    ],
+    "parent_direct_objects": 1
+   },
+   "objects": [
+    {
+     "guid": "e7e0b706-9c21-5860-a5ac-2655d53b39d7",
+     "area": 120.0
+    },
+    {
+     "guid": "3755e12b-f381-5a81-a530-3a3dfaab8177",
+     "area": 100.0
+    },
+    {
+     "guid": "161b2993-1d3b-5df0-bbff-b2523be46d9b",
+     "area": 100.0
+    },
+    {
+     "guid": "184aa541-422d-5db8-8d7c-6ebf30d01fab",
+     "area": 100.0
+    },
+    {
+     "guid": "8a2acdf2-18f0-5e93-a3df-d827c7e4a4fc",
+     "area": 64.0
+    },
+    {
+     "guid": "75cee7b0-c77a-5e12-ad1c-00b6e096ce49",
+     "area": 36.0
+    },
+    {
+     "guid": "e669c636-31e3-5fdd-8c2e-d28d02cd4e9b",
+     "area": 16.0
+    },
+    {
+     "guid": "c941c450-8de1-57ca-bb4b-6d7ea69191f5",
+     "area": 364.0
+    },
+    {
+     "guid": "3dca45db-1490-5fbe-9a67-6680acc7a091",
+     "area": 100.0
+    },
+    {
+     "guid": "f5866292-a548-5ea1-86f3-ebbdc291515a",
+     "area": 100.0
+    },
+    {
+     "guid": "bbb9cce1-9822-5302-bd1f-70d2be4ffddc",
+     "area": 9.0
+    },
+    {
+     "guid": "a98ec91c-651c-53af-aac3-a3a15d7c2f36",
+     "area": 20.0
+    },
+    {
+     "guid": "40c58e75-334e-52ed-8fab-24cdb32ff5e7",
+     "area": 50.0
+    }
+   ]
+  },
+  "s4|layer3": {
+   "tree": {
+    "NUF 2": {
+     "area": 64.0,
+     "children": {}
+    },
+    "—": {
+     "area": 1030.0,
+     "children": {}
+    }
+   },
+   "overall_total": 1094.0,
+   "warnings": [],
+   "layer_info": {
+    "included": [
+     [
+      "Building::OG 02::NUF 1",
+      "OG 02",
+      "NUF 1"
+     ],
+     [
+      "Building::OG 02",
+      "OG 02",
+      "—"
+     ],
+     [
+      "Building::OG 01::NUF 1",
+      "OG 01",
+      "NUF 1"
+     ],
+     [
+      "Building::OG 01::Wohnen::NUF 2",
+      "OG 01",
+      "NUF 2"
+     ],
+     [
+      "Building::OG 01::TF",
+      "OG 01",
+      "TF"
+     ],
+     [
+      "Building::OG 01::Wohnen",
+      "OG 01",
+      "Wohnen"
+     ],
+     [
+      "Building::OG 01",
+      "OG 01",
+      "—"
+     ],
+     [
+      "Building::EG 00::NUF 1",
+      "EG 00",
+      "NUF 1"
+     ],
+     [
+      "Building::EG 00::VF",
+      "EG 00",
+      "VF"
+     ],
+     [
+      "Building::EG 00",
+      "EG 00",
+      "—"
+     ]
+    ],
+    "ignored": [
+     "Building::EG 00::_Hilfslinien",
+     "Building::_TEXT"
+    ],
+    "parent_direct_objects": 1
+   },
+   "objects": [
+    {
+     "guid": "e7e0b706-9c21-5860-a5ac-2655d53b39d7",
+     "area": 120.0
+    },
+    {
+     "guid": "3755e12b-f381-5a81-a530-3a3dfaab8177",
+     "area": 100.0
+    },
+    {
+     "guid": "161b2993-1d3b-5df0-bbff-b2523be46d9b",
+     "area": 100.0
+    },
+    {
+     "guid": "184aa541-422d-5db8-8d7c-6ebf30d01fab",
+     "area": 100.0
+    },
+    {
+     "guid": "8a2acdf2-18f0-5e93-a3df-d827c7e4a4fc",
+     "area": 64.0
+    },
+    {
+     "guid": "75cee7b0-c77a-5e12-ad1c-00b6e096ce49",
+     "area": 36.0
+    },
+    {
+     "guid": "e669c636-31e3-5fdd-8c2e-d28d02cd4e9b",
+     "area": 16.0
+    },
+    {
+     "guid": "c941c450-8de1-57ca-bb4b-6d7ea69191f5",
+     "area": 364.0
+    },
+    {
+     "guid": "3dca45db-1490-5fbe-9a67-6680acc7a091",
+     "area": 100.0
+    },
+    {
+     "guid": "f5866292-a548-5ea1-86f3-ebbdc291515a",
+     "area": 100.0
+    },
+    {
+     "guid": "bbb9cce1-9822-5302-bd1f-70d2be4ffddc",
+     "area": 9.0
+    },
+    {
+     "guid": "a98ec91c-651c-53af-aac3-a3a15d7c2f36",
+     "area": 20.0
+    },
+    {
+     "guid": "40c58e75-334e-52ed-8fab-24cdb32ff5e7",
+     "area": 50.0
+    }
+   ]
+  },
+  "s4|empty": {
+   "tree": {},
+   "overall_total": 0.0,
+   "warnings": [
+    "[!] No dimensions defined."
+   ],
+   "layer_info": null
+  },
+  "r|category|brutto": {
+   "entries": [
+    {
+     "label": "NUF 1",
+     "measured": 914.0,
+     "goal": 900.0,
+     "b_meas": 914.0,
+     "b_goal": 900.0,
+     "n_meas": 415.45454545454544,
+     "n_goal": 400.0,
+     "metric": "brutto",
+     "mode_tag": "Gross"
+    },
+    {
+     "label": "NUF 2",
+     "measured": 64.0,
+     "goal": null,
+     "b_meas": 64.0,
+     "b_goal": null,
+     "n_meas": 29.09090909090909,
+     "n_goal": null,
+     "metric": "brutto",
+     "mode_tag": "Gross"
+    },
+    {
+     "label": "TF",
+     "measured": 36.0,
+     "goal": 30.0,
+     "b_meas": 36.0,
+     "b_goal": 30.0,
+     "n_meas": 16.363636363636363,
+     "n_goal": null,
+     "metric": "brutto",
+     "mode_tag": "Gross"
+    },
+    {
+     "label": "VF",
+     "measured": 79.0,
+     "goal": 100.0,
+     "b_meas": 79.0,
+     "b_goal": 100.0,
+     "n_meas": 35.90909090909091,
+     "n_goal": 45.45454545454545,
+     "metric": "brutto",
+     "mode_tag": "Gross"
+    },
+    {
+     "label": "—",
+     "measured": 16.0,
+     "goal": null,
+     "b_meas": 16.0,
+     "b_goal": null,
+     "n_meas": 7.2727272727272725,
+     "n_goal": null,
+     "metric": "brutto",
+     "mode_tag": "Gross"
+    }
+   ],
+   "warnings": [
+    "[!] No Gross target set for 'NUF 2' (Settings → Target Areas)",
+    "[!] No Gross target set for '—' (Settings → Target Areas)"
+   ]
+  },
+  "r|category|netto": {
+   "entries": [
+    {
+     "label": "NUF 1",
+     "measured": 415.45454545454544,
+     "goal": 400.0,
+     "b_meas": 914.0,
+     "b_goal": 900.0,
+     "n_meas": 415.45454545454544,
+     "n_goal": 400.0,
+     "metric": "netto",
+     "mode_tag": "Net"
+    },
+    {
+     "label": "NUF 2",
+     "measured": 29.09090909090909,
+     "goal": null,
+     "b_meas": 64.0,
+     "b_goal": null,
+     "n_meas": 29.09090909090909,
+     "n_goal": null,
+     "metric": "netto",
+     "mode_tag": "Net"
+    },
+    {
+     "label": "TF",
+     "measured": 16.363636363636363,
+     "goal": null,
+     "b_meas": 36.0,
+     "b_goal": 30.0,
+     "n_meas": 16.363636363636363,
+     "n_goal": null,
+     "metric": "netto",
+     "mode_tag": "Net"
+    },
+    {
+     "label": "VF",
+     "measured": 35.90909090909091,
+     "goal": 45.45454545454545,
+     "b_meas": 79.0,
+     "b_goal": 100.0,
+     "n_meas": 35.90909090909091,
+     "n_goal": 45.45454545454545,
+     "metric": "netto",
+     "mode_tag": "Net"
+    },
+    {
+     "label": "—",
+     "measured": 7.2727272727272725,
+     "goal": null,
+     "b_meas": 16.0,
+     "b_goal": null,
+     "n_meas": 7.2727272727272725,
+     "n_goal": null,
+     "metric": "netto",
+     "mode_tag": "Net"
+    }
+   ],
+   "warnings": [
+    "[!] No Net target set for 'NUF 2' (Settings → Target Areas)",
+    "[!] No Net target set for 'TF' (Settings → Target Areas)",
+    "[!] No Net target set for '—' (Settings → Target Areas)"
+   ]
+  },
+  "r|category|factor0": {
+   "entries": [
+    {
+     "label": "NUF 1",
+     "measured": 0.0,
+     "goal": 400.0,
+     "b_meas": 914.0,
+     "b_goal": 900.0,
+     "n_meas": 0.0,
+     "n_goal": 400.0,
+     "metric": "netto",
+     "mode_tag": "Net"
+    },
+    {
+     "label": "NUF 2",
+     "measured": 0.0,
+     "goal": null,
+     "b_meas": 64.0,
+     "b_goal": null,
+     "n_meas": 0.0,
+     "n_goal": null,
+     "metric": "netto",
+     "mode_tag": "Net"
+    },
+    {
+     "label": "TF",
+     "measured": 0.0,
+     "goal": null,
+     "b_meas": 36.0,
+     "b_goal": 30.0,
+     "n_meas": 0.0,
+     "n_goal": null,
+     "metric": "netto",
+     "mode_tag": "Net"
+    },
+    {
+     "label": "VF",
+     "measured": 0.0,
+     "goal": null,
+     "b_meas": 79.0,
+     "b_goal": 100.0,
+     "n_meas": 0.0,
+     "n_goal": null,
+     "metric": "netto",
+     "mode_tag": "Net"
+    },
+    {
+     "label": "—",
+     "measured": 0.0,
+     "goal": null,
+     "b_meas": 16.0,
+     "b_goal": null,
+     "n_meas": 0.0,
+     "n_goal": null,
+     "metric": "netto",
+     "mode_tag": "Net"
+    }
+   ],
+   "warnings": [
+    "[!] No Net target set for 'NUF 2' (Settings → Target Areas)",
+    "[!] No Net target set for 'TF' (Settings → Target Areas)",
+    "[!] No Net target set for 'VF' (Settings → Target Areas)",
+    "[!] No Net target set for '—' (Settings → Target Areas)"
+   ]
+  },
+  "r|level|brutto": {
+   "entries": [
+    {
+     "label": "EG 00",
+     "measured": 608.0,
+     "goal": 1000.0,
+     "b_meas": 608.0,
+     "b_goal": 1000.0,
+     "n_meas": 276.3636363636363,
+     "n_goal": 454.5454545454545,
+     "metric": "brutto",
+     "mode_tag": "Gross"
+    },
+    {
+     "label": "OG 01",
+     "measured": 366.0,
+     "goal": null,
+     "b_meas": 366.0,
+     "b_goal": null,
+     "n_meas": 166.36363636363635,
+     "n_goal": null,
+     "metric": "brutto",
+     "mode_tag": "Gross"
+    },
+    {
+     "label": "OG 02",
+     "measured": 120.0,
+     "goal": null,
+     "b_meas": 120.0,
+     "b_goal": null,
+     "n_meas": 54.54545454545454,
+     "n_goal": null,
+     "metric": "brutto",
+     "mode_tag": "Gross"
+    }
+   ],
+   "warnings": [
+    "[!] No Gross target set for 'OG 01' (Settings → Target Areas)",
+    "[!] No Gross target set for 'OG 02' (Settings → Target Areas)"
+   ]
+  },
+  "r|nutzung|brutto": {
+   "entries": [
+    {
+     "label": "Circulation",
+     "measured": 70.0,
+     "goal": null,
+     "b_meas": 70.0,
+     "b_goal": null,
+     "n_meas": 46.666666666666664,
+     "n_goal": null,
+     "metric": "brutto",
+     "mode_tag": "Gross"
+    },
+    {
+     "label": "Living",
+     "measured": 64.0,
+     "goal": null,
+     "b_meas": 64.0,
+     "b_goal": null,
+     "n_meas": 42.666666666666664,
+     "n_goal": null,
+     "metric": "brutto",
+     "mode_tag": "Gross"
+    },
+    {
+     "label": "Office",
+     "measured": 794.0,
+     "goal": 800.0,
+     "b_meas": 794.0,
+     "b_goal": 800.0,
+     "n_meas": 529.3333333333334,
+     "n_goal": 533.3333333333334,
+     "metric": "brutto",
+     "mode_tag": "Gross"
+    },
+    {
+     "label": "Storage",
+     "measured": 16.0,
+     "goal": null,
+     "b_meas": 16.0,
+     "b_goal": null,
+     "n_meas": 10.666666666666666,
+     "n_goal": null,
+     "metric": "brutto",
+     "mode_tag": "Gross"
+    },
+    {
+     "label": "—",
+     "measured": 165.0,
+     "goal": null,
+     "b_meas": 165.0,
+     "b_goal": null,
+     "n_meas": 110.0,
+     "n_goal": null,
+     "metric": "brutto",
+     "mode_tag": "Gross"
+    }
+   ],
+   "warnings": [
+    "[!] No Gross target set for 'Circulation' (Settings → Target Areas)",
+    "[!] No Gross target set for 'Living' (Settings → Target Areas)",
+    "[!] No Gross target set for 'Storage' (Settings → Target Areas)",
+    "[!] No Gross target set for '—' (Settings → Target Areas)"
+   ]
+  },
+  "labels": {
+   "7340f62b-21c4-50a3-8726-2c1b23879412": "7340f62b…",
+   "b7cd7fe1-2bf6-5fdf-8e93-0d3300de3f7a": "Nachbar",
+   "1a7c0534-895e-5066-a3b9-4014de898533": "Parent",
+   "e7e0b706-9c21-5860-a5ac-2655d53b39d7": "e7e0b706…",
+   "e669c636-31e3-5fdd-8c2e-d28d02cd4e9b": "Lager",
+   "8a2acdf2-18f0-5e93-a3df-d827c7e4a4fc": "Wohnen 1",
+   "75cee7b0-c77a-5e12-ad1c-00b6e096ce49": "Technik",
+   "3755e12b-f381-5a81-a530-3a3dfaab8177": "Galerie",
+   "161b2993-1d3b-5df0-bbff-b2523be46d9b": "Büro 4",
+   "184aa541-422d-5db8-8d7c-6ebf30d01fab": "Büro 3",
+   "323e8662-3a51-54a7-b685-9cd06d1fd376": "IGNORED",
+   "bbb9cce1-9822-5302-bd1f-70d2be4ffddc": "Schacht",
+   "a98ec91c-651c-53af-aac3-a3a15d7c2f36": "Treppe",
+   "c941c450-8de1-57ca-bb4b-6d7ea69191f5": "Hof",
+   "40c58e75-334e-52ed-8fab-24cdb32ff5e7": "Flur",
+   "3dca45db-1490-5fbe-9a67-6680acc7a091": "Büro 2",
+   "f5866292-a548-5ea1-86f3-ebbdc291515a": "Büro 1"
+  },
+  "clean_label": {
+   "Büro": "Büro",
+   " Büro ": "Büro",
+   "A​B": "AB",
+   "﻿X": "X",
+   "": "",
+   "ﬁ": "fi"
+  },
+  "dim_label": [
+   "Level (layer)",
+   "Category (layer)",
+   "Layer @ 2",
+   "Raum",
+   "—"
+  ]
+ }
+}

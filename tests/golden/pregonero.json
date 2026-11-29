@@ -1,0 +1,666 @@
+{
+ "tool": "pregonero",
+ "fixture": "userdata.3dm",
+ "python": "Tagging/Pregonero.py",
+ "generated": "2026-11-29",
+ "rhino": "8.37.26307.15001",
+ "notes": [
+  "The interactive two-click loop (run_tagging) needs viewport picks and is not dumped; place_leader/place_text are called directly with the bounding-box centre as arrow point.",
+  "ensure_keys runs after the read-only cases, so object_user_text shows the fixture's original user text."
+ ],
+ "cases": {
+  "parse_template_keys": {
+   "{Name}": [
+    "Name"
+   ],
+   "{Type}: {Name}\n{Floor}": [
+    "Type",
+    "Name",
+    "Floor"
+   ],
+   "{ Name } / {Name} / {Zone}": [
+    "Name",
+    "Zone"
+   ],
+   "No placeholders": [],
+   "{Status}{Missing Key}": [
+    "Status",
+    "Missing Key"
+   ],
+   "{a{b}c} {} {  }": [
+    "b"
+   ],
+   "": []
+  },
+  "object_user_text": {
+   "baee6b4d-f685-56df-b2e6-c29e802a7e88": [
+    [
+     "Type",
+     "  Padded  "
+    ],
+    [
+     "Name",
+     "Leading and trailing"
+    ]
+   ],
+   "a122d1de-919b-53f3-a29f-f9b5c8e09a99": [
+    [
+     "Type",
+     "Furniture"
+    ]
+   ],
+   "cadd5906-fd60-5244-aea2-3f8fad1ac9a6": [],
+   "5a88a62d-803d-5895-b9ac-de3c32533c0c": [
+    [
+     "name",
+     "lowercase key"
+    ],
+    [
+     "Elevation",
+     "99.9"
+    ]
+   ],
+   "30a7206b-01ee-5645-b0fa-5934dd91e543": [
+    [
+     "Name",
+     "Survey A"
+    ],
+    [
+     "Elevation",
+     "101.25"
+    ]
+   ],
+   "e6d61c68-ba51-5129-8208-87a121796292": [
+    [
+     "Type",
+     "Room"
+    ],
+    [
+     "Name",
+     "Küche"
+    ],
+    [
+     "Area",
+     "12"
+    ]
+   ],
+   "2b64a882-392a-5200-8b7d-b8d2c9b83329": [
+    [
+     "Type",
+     "Room"
+    ],
+    [
+     "Name",
+     "Büro"
+    ],
+    [
+     "Area",
+     "24.5"
+    ],
+    [
+     "Zone",
+     "North"
+    ]
+   ],
+   "b01231a8-f010-5d69-b994-819dc715618b": [
+    [
+     "Type",
+     "Wall"
+    ],
+    [
+     "Name",
+     "Innenwand"
+    ],
+    [
+     "Floor",
+     "OG1"
+    ],
+    [
+     "Material",
+     "Mauerwerk"
+    ]
+   ],
+   "1781608d-aee0-522f-a21d-6647bf8ec1db": [
+    [
+     "Type",
+     "Wall"
+    ],
+    [
+     "Name",
+     "Außenwand"
+    ],
+    [
+     "Floor",
+     "EG"
+    ],
+    [
+     "Material",
+     "Beton C30/37"
+    ]
+   ],
+   "fa9cba69-dc40-54a7-af52-6ee0713b4eec": [
+    [
+     "Type",
+     "Window"
+    ],
+    [
+     "Name",
+     "W-02"
+    ],
+    [
+     "Floor",
+     "OG1"
+    ],
+    [
+     "Status",
+     "Rejected"
+    ],
+    [
+     "Zone",
+     "south"
+    ]
+   ],
+   "2ab0818d-dd92-566b-a6c9-05bd975c05af": [
+    [
+     "Type",
+     "Window"
+    ],
+    [
+     "Name",
+     "W-01"
+    ],
+    [
+     "Floor",
+     "EG"
+    ],
+    [
+     "Status",
+     "Pending"
+    ]
+   ],
+   "ecf90a5a-02e2-578e-98cb-56830d33214d": [
+    [
+     "Type",
+     "Door"
+    ],
+    [
+     "Name",
+     "D-03 fire"
+    ],
+    [
+     "Floor",
+     "EG"
+    ],
+    [
+     "Zone",
+     "North"
+    ]
+   ],
+   "97e58e66-c228-5d01-b1af-c56aa80ac7a7": [
+    [
+     "Type",
+     "door"
+    ],
+    [
+     "Name",
+     "D-02"
+    ],
+    [
+     "Floor",
+     "OG1"
+    ],
+    [
+     "Status",
+     "approved"
+    ],
+    [
+     "Zone",
+     "South"
+    ]
+   ],
+   "24221e51-aecb-59fd-b669-bf9cf0a34a4d": [
+    [
+     "Type",
+     "Door"
+    ],
+    [
+     "Name",
+     "D-01"
+    ],
+    [
+     "Floor",
+     "EG"
+    ],
+    [
+     "Status",
+     "Approved"
+    ],
+    [
+     "Zone",
+     "North"
+    ]
+   ]
+  },
+  "build_leader_text": {
+   "baee6b4d-f685-56df-b2e6-c29e802a7e88": "%<UserText(\"baee6b4d-f685-56df-b2e6-c29e802a7e88\",\"Type\")>%: %<UserText(\"baee6b4d-f685-56df-b2e6-c29e802a7e88\",\"Name\")>%\n%<UserText(\"baee6b4d-f685-56df-b2e6-c29e802a7e88\",\"Floor\")>%",
+   "a122d1de-919b-53f3-a29f-f9b5c8e09a99": "%<UserText(\"a122d1de-919b-53f3-a29f-f9b5c8e09a99\",\"Type\")>%: %<UserText(\"a122d1de-919b-53f3-a29f-f9b5c8e09a99\",\"Name\")>%\n%<UserText(\"a122d1de-919b-53f3-a29f-f9b5c8e09a99\",\"Floor\")>%",
+   "cadd5906-fd60-5244-aea2-3f8fad1ac9a6": "%<UserText(\"cadd5906-fd60-5244-aea2-3f8fad1ac9a6\",\"Type\")>%: %<UserText(\"cadd5906-fd60-5244-aea2-3f8fad1ac9a6\",\"Name\")>%\n%<UserText(\"cadd5906-fd60-5244-aea2-3f8fad1ac9a6\",\"Floor\")>%",
+   "5a88a62d-803d-5895-b9ac-de3c32533c0c": "%<UserText(\"5a88a62d-803d-5895-b9ac-de3c32533c0c\",\"Type\")>%: %<UserText(\"5a88a62d-803d-5895-b9ac-de3c32533c0c\",\"Name\")>%\n%<UserText(\"5a88a62d-803d-5895-b9ac-de3c32533c0c\",\"Floor\")>%",
+   "30a7206b-01ee-5645-b0fa-5934dd91e543": "%<UserText(\"30a7206b-01ee-5645-b0fa-5934dd91e543\",\"Type\")>%: %<UserText(\"30a7206b-01ee-5645-b0fa-5934dd91e543\",\"Name\")>%\n%<UserText(\"30a7206b-01ee-5645-b0fa-5934dd91e543\",\"Floor\")>%",
+   "e6d61c68-ba51-5129-8208-87a121796292": "%<UserText(\"e6d61c68-ba51-5129-8208-87a121796292\",\"Type\")>%: %<UserText(\"e6d61c68-ba51-5129-8208-87a121796292\",\"Name\")>%\n%<UserText(\"e6d61c68-ba51-5129-8208-87a121796292\",\"Floor\")>%",
+   "2b64a882-392a-5200-8b7d-b8d2c9b83329": "%<UserText(\"2b64a882-392a-5200-8b7d-b8d2c9b83329\",\"Type\")>%: %<UserText(\"2b64a882-392a-5200-8b7d-b8d2c9b83329\",\"Name\")>%\n%<UserText(\"2b64a882-392a-5200-8b7d-b8d2c9b83329\",\"Floor\")>%",
+   "b01231a8-f010-5d69-b994-819dc715618b": "%<UserText(\"b01231a8-f010-5d69-b994-819dc715618b\",\"Type\")>%: %<UserText(\"b01231a8-f010-5d69-b994-819dc715618b\",\"Name\")>%\n%<UserText(\"b01231a8-f010-5d69-b994-819dc715618b\",\"Floor\")>%",
+   "1781608d-aee0-522f-a21d-6647bf8ec1db": "%<UserText(\"1781608d-aee0-522f-a21d-6647bf8ec1db\",\"Type\")>%: %<UserText(\"1781608d-aee0-522f-a21d-6647bf8ec1db\",\"Name\")>%\n%<UserText(\"1781608d-aee0-522f-a21d-6647bf8ec1db\",\"Floor\")>%",
+   "fa9cba69-dc40-54a7-af52-6ee0713b4eec": "%<UserText(\"fa9cba69-dc40-54a7-af52-6ee0713b4eec\",\"Type\")>%: %<UserText(\"fa9cba69-dc40-54a7-af52-6ee0713b4eec\",\"Name\")>%\n%<UserText(\"fa9cba69-dc40-54a7-af52-6ee0713b4eec\",\"Floor\")>%",
+   "2ab0818d-dd92-566b-a6c9-05bd975c05af": "%<UserText(\"2ab0818d-dd92-566b-a6c9-05bd975c05af\",\"Type\")>%: %<UserText(\"2ab0818d-dd92-566b-a6c9-05bd975c05af\",\"Name\")>%\n%<UserText(\"2ab0818d-dd92-566b-a6c9-05bd975c05af\",\"Floor\")>%",
+   "ecf90a5a-02e2-578e-98cb-56830d33214d": "%<UserText(\"ecf90a5a-02e2-578e-98cb-56830d33214d\",\"Type\")>%: %<UserText(\"ecf90a5a-02e2-578e-98cb-56830d33214d\",\"Name\")>%\n%<UserText(\"ecf90a5a-02e2-578e-98cb-56830d33214d\",\"Floor\")>%",
+   "97e58e66-c228-5d01-b1af-c56aa80ac7a7": "%<UserText(\"97e58e66-c228-5d01-b1af-c56aa80ac7a7\",\"Type\")>%: %<UserText(\"97e58e66-c228-5d01-b1af-c56aa80ac7a7\",\"Name\")>%\n%<UserText(\"97e58e66-c228-5d01-b1af-c56aa80ac7a7\",\"Floor\")>%",
+   "24221e51-aecb-59fd-b669-bf9cf0a34a4d": "%<UserText(\"24221e51-aecb-59fd-b669-bf9cf0a34a4d\",\"Type\")>%: %<UserText(\"24221e51-aecb-59fd-b669-bf9cf0a34a4d\",\"Name\")>%\n%<UserText(\"24221e51-aecb-59fd-b669-bf9cf0a34a4d\",\"Floor\")>%"
+  },
+  "bbox_center": {
+   "baee6b4d-f685-56df-b2e6-c29e802a7e88": [
+    13.0,
+    9.0,
+    1.0
+   ],
+   "a122d1de-919b-53f3-a29f-f9b5c8e09a99": [
+    9.0,
+    9.0,
+    1.0
+   ],
+   "cadd5906-fd60-5244-aea2-3f8fad1ac9a6": [
+    5.0,
+    9.0,
+    1.0
+   ],
+   "5a88a62d-803d-5895-b9ac-de3c32533c0c": [
+    0.0,
+    8.0,
+    0.0
+   ],
+   "30a7206b-01ee-5645-b0fa-5934dd91e543": [
+    16.0,
+    4.0,
+    0.0
+   ],
+   "e6d61c68-ba51-5129-8208-87a121796292": [
+    13.5,
+    5.5,
+    0.0
+   ],
+   "2b64a882-392a-5200-8b7d-b8d2c9b83329": [
+    9.5,
+    5.5,
+    0.0
+   ],
+   "b01231a8-f010-5d69-b994-819dc715618b": [
+    5.0,
+    5.0,
+    1.0
+   ],
+   "1781608d-aee0-522f-a21d-6647bf8ec1db": [
+    1.0,
+    5.0,
+    1.0
+   ],
+   "fa9cba69-dc40-54a7-af52-6ee0713b4eec": [
+    17.0,
+    1.0,
+    1.0
+   ],
+   "2ab0818d-dd92-566b-a6c9-05bd975c05af": [
+    13.0,
+    1.0,
+    1.0
+   ],
+   "ecf90a5a-02e2-578e-98cb-56830d33214d": [
+    9.0,
+    1.0,
+    1.0
+   ],
+   "97e58e66-c228-5d01-b1af-c56aa80ac7a7": [
+    5.0,
+    1.0,
+    1.0
+   ],
+   "24221e51-aecb-59fd-b669-bf9cf0a34a4d": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "ensure_keys": {
+   "template": "{Type} {Name} {Status}",
+   "created": {
+    "baee6b4d-f685-56df-b2e6-c29e802a7e88": [
+     "Status"
+    ],
+    "a122d1de-919b-53f3-a29f-f9b5c8e09a99": [
+     "Name",
+     "Status"
+    ],
+    "cadd5906-fd60-5244-aea2-3f8fad1ac9a6": [
+     "Type",
+     "Name",
+     "Status"
+    ],
+    "5a88a62d-803d-5895-b9ac-de3c32533c0c": [
+     "Type",
+     "Name",
+     "Status"
+    ],
+    "30a7206b-01ee-5645-b0fa-5934dd91e543": [
+     "Type",
+     "Status"
+    ],
+    "e6d61c68-ba51-5129-8208-87a121796292": [
+     "Status"
+    ],
+    "2b64a882-392a-5200-8b7d-b8d2c9b83329": [
+     "Status"
+    ],
+    "b01231a8-f010-5d69-b994-819dc715618b": [
+     "Status"
+    ],
+    "1781608d-aee0-522f-a21d-6647bf8ec1db": [
+     "Status"
+    ],
+    "fa9cba69-dc40-54a7-af52-6ee0713b4eec": [],
+    "2ab0818d-dd92-566b-a6c9-05bd975c05af": [],
+    "ecf90a5a-02e2-578e-98cb-56830d33214d": [
+     "Status"
+    ],
+    "97e58e66-c228-5d01-b1af-c56aa80ac7a7": [],
+    "24221e51-aecb-59fd-b669-bf9cf0a34a4d": []
+   },
+   "keys_after": {
+    "baee6b4d-f685-56df-b2e6-c29e802a7e88": [
+     "Name",
+     "Status",
+     "Type"
+    ],
+    "a122d1de-919b-53f3-a29f-f9b5c8e09a99": [
+     "Name",
+     "Status",
+     "Type"
+    ],
+    "cadd5906-fd60-5244-aea2-3f8fad1ac9a6": [
+     "Name",
+     "Status",
+     "Type"
+    ],
+    "5a88a62d-803d-5895-b9ac-de3c32533c0c": [
+     "Elevation",
+     "Status",
+     "Type",
+     "name"
+    ],
+    "30a7206b-01ee-5645-b0fa-5934dd91e543": [
+     "Elevation",
+     "Name",
+     "Status",
+     "Type"
+    ],
+    "e6d61c68-ba51-5129-8208-87a121796292": [
+     "Area",
+     "Name",
+     "Status",
+     "Type"
+    ],
+    "2b64a882-392a-5200-8b7d-b8d2c9b83329": [
+     "Area",
+     "Name",
+     "Status",
+     "Type",
+     "Zone"
+    ],
+    "b01231a8-f010-5d69-b994-819dc715618b": [
+     "Floor",
+     "Material",
+     "Name",
+     "Status",
+     "Type"
+    ],
+    "1781608d-aee0-522f-a21d-6647bf8ec1db": [
+     "Floor",
+     "Material",
+     "Name",
+     "Status",
+     "Type"
+    ],
+    "fa9cba69-dc40-54a7-af52-6ee0713b4eec": [
+     "Floor",
+     "Name",
+     "Status",
+     "Type",
+     "Zone"
+    ],
+    "2ab0818d-dd92-566b-a6c9-05bd975c05af": [
+     "Floor",
+     "Name",
+     "Status",
+     "Type"
+    ],
+    "ecf90a5a-02e2-578e-98cb-56830d33214d": [
+     "Floor",
+     "Name",
+     "Status",
+     "Type",
+     "Zone"
+    ],
+    "97e58e66-c228-5d01-b1af-c56aa80ac7a7": [
+     "Floor",
+     "Name",
+     "Status",
+     "Type",
+     "Zone"
+    ],
+    "24221e51-aecb-59fd-b669-bf9cf0a34a4d": [
+     "Floor",
+     "Name",
+     "Status",
+     "Type",
+     "Zone"
+    ]
+   },
+   "values": {
+    "baee6b4d-f685-56df-b2e6-c29e802a7e88": {
+     "Type": "  Padded  ",
+     "Name": "Leading and trailing",
+     "Status": "TBD"
+    },
+    "a122d1de-919b-53f3-a29f-f9b5c8e09a99": {
+     "Type": "Furniture",
+     "Name": "TBD",
+     "Status": "TBD"
+    },
+    "cadd5906-fd60-5244-aea2-3f8fad1ac9a6": {
+     "Type": "TBD",
+     "Name": "TBD",
+     "Status": "TBD"
+    },
+    "5a88a62d-803d-5895-b9ac-de3c32533c0c": {
+     "Type": "TBD",
+     "Name": "TBD",
+     "Status": "TBD"
+    },
+    "30a7206b-01ee-5645-b0fa-5934dd91e543": {
+     "Type": "TBD",
+     "Name": "Survey A",
+     "Status": "TBD"
+    },
+    "e6d61c68-ba51-5129-8208-87a121796292": {
+     "Type": "Room",
+     "Name": "Küche",
+     "Status": "TBD"
+    },
+    "2b64a882-392a-5200-8b7d-b8d2c9b83329": {
+     "Type": "Room",
+     "Name": "Büro",
+     "Status": "TBD"
+    },
+    "b01231a8-f010-5d69-b994-819dc715618b": {
+     "Type": "Wall",
+     "Name": "Innenwand",
+     "Status": "TBD"
+    },
+    "1781608d-aee0-522f-a21d-6647bf8ec1db": {
+     "Type": "Wall",
+     "Name": "Außenwand",
+     "Status": "TBD"
+    },
+    "fa9cba69-dc40-54a7-af52-6ee0713b4eec": {
+     "Type": "Window",
+     "Name": "W-02",
+     "Status": "Rejected"
+    },
+    "2ab0818d-dd92-566b-a6c9-05bd975c05af": {
+     "Type": "Window",
+     "Name": "W-01",
+     "Status": "Pending"
+    },
+    "ecf90a5a-02e2-578e-98cb-56830d33214d": {
+     "Type": "Door",
+     "Name": "D-03 fire",
+     "Status": "TBD"
+    },
+    "97e58e66-c228-5d01-b1af-c56aa80ac7a7": {
+     "Type": "door",
+     "Name": "D-02",
+     "Status": "approved"
+    },
+    "24221e51-aecb-59fd-b669-bf9cf0a34a4d": {
+     "Type": "Door",
+     "Name": "D-01",
+     "Status": "Approved"
+    }
+   }
+  },
+  "place": {
+   "baee6b4d-f685-56df-b2e6-c29e802a7e88": {
+    "leader": {
+     "type": "Leader",
+     "text_with_fields": "%<UserText(\"baee6b4d-f685-56df-b2e6-c29e802a7e88\",\"Name\")>% (%<UserText(\"baee6b4d-f685-56df-b2e6-c29e802a7e88\",\"Type\")>%)",
+     "plain_text": "%<UserText(\"baee6b4d-f685-56df-b2e6-c29e802a7e88\",\"Name\")>% (%<UserText(\"baee6b4d-f685-56df-b2e6-c29e802a7e88\",\"Type\")>%)",
+     "text_height": 0.4,
+     "points": [
+      [
+       13.0,
+       9.0,
+       1.0
+      ],
+      [
+       15.0,
+       10.5,
+       1.0
+      ]
+     ]
+    },
+    "text": {
+     "type": "TextEntity",
+     "text_with_fields": "%<UserText(\"baee6b4d-f685-56df-b2e6-c29e802a7e88\",\"Name\")>%",
+     "plain_text": "%<UserText(\"baee6b4d-f685-56df-b2e6-c29e802a7e88\",\"Name\")>%",
+     "text_height": 0.3,
+     "plane_origin": [
+      13.0,
+      7.0,
+      1.0
+     ]
+    }
+   },
+   "a122d1de-919b-53f3-a29f-f9b5c8e09a99": {
+    "leader": {
+     "type": "Leader",
+     "text_with_fields": "%<UserText(\"a122d1de-919b-53f3-a29f-f9b5c8e09a99\",\"Name\")>% (%<UserText(\"a122d1de-919b-53f3-a29f-f9b5c8e09a99\",\"Type\")>%)",
+     "plain_text": "%<UserText(\"a122d1de-919b-53f3-a29f-f9b5c8e09a99\",\"Name\")>% (%<UserText(\"a122d1de-919b-53f3-a29f-f9b5c8e09a99\",\"Type\")>%)",
+     "text_height": 0.4,
+     "points": [
+      [
+       9.0,
+       9.0,
+       1.0
+      ],
+      [
+       11.0,
+       10.5,
+       1.0
+      ]
+     ]
+    },
+    "text": {
+     "type": "TextEntity",
+     "text_with_fields": "%<UserText(\"a122d1de-919b-53f3-a29f-f9b5c8e09a99\",\"Name\")>%",
+     "plain_text": "%<UserText(\"a122d1de-919b-53f3-a29f-f9b5c8e09a99\",\"Name\")>%",
+     "text_height": 0.3,
+     "plane_origin": [
+      9.0,
+      7.0,
+      1.0
+     ]
+    }
+   },
+   "cadd5906-fd60-5244-aea2-3f8fad1ac9a6": {
+    "leader": {
+     "type": "Leader",
+     "text_with_fields": "%<UserText(\"cadd5906-fd60-5244-aea2-3f8fad1ac9a6\",\"Name\")>% (%<UserText(\"cadd5906-fd60-5244-aea2-3f8fad1ac9a6\",\"Type\")>%)",
+     "plain_text": "%<UserText(\"cadd5906-fd60-5244-aea2-3f8fad1ac9a6\",\"Name\")>% (%<UserText(\"cadd5906-fd60-5244-aea2-3f8fad1ac9a6\",\"Type\")>%)",
+     "text_height": 0.4,
+     "points": [
+      [
+       5.0,
+       9.0,
+       1.0
+      ],
+      [
+       7.0,
+       10.5,
+       1.0
+      ]
+     ]
+    },
+    "text": {
+     "type": "TextEntity",
+     "text_with_fields": "%<UserText(\"cadd5906-fd60-5244-aea2-3f8fad1ac9a6\",\"Name\")>%",
+     "plain_text": "%<UserText(\"cadd5906-fd60-5244-aea2-3f8fad1ac9a6\",\"Name\")>%",
+     "text_height": 0.3,
+     "plane_origin": [
+      5.0,
+      7.0,
+      1.0
+     ]
+    }
+   },
+   "5a88a62d-803d-5895-b9ac-de3c32533c0c": {
+    "leader": {
+     "type": "Leader",
+     "text_with_fields": "%<UserText(\"5a88a62d-803d-5895-b9ac-de3c32533c0c\",\"Name\")>% (%<UserText(\"5a88a62d-803d-5895-b9ac-de3c32533c0c\",\"Type\")>%)",
+     "plain_text": "%<UserText(\"5a88a62d-803d-5895-b9ac-de3c32533c0c\",\"Name\")>% (%<UserText(\"5a88a62d-803d-5895-b9ac-de3c32533c0c\",\"Type\")>%)",
+     "text_height": 0.4,
+     "points": [
+      [
+       0.0,
+       8.0,
+       0.0
+      ],
+      [
+       2.0,
+       9.5,
+       0.0
+      ]
+     ]
+    },
+    "text": {
+     "type": "TextEntity",
+     "text_with_fields": "%<UserText(\"5a88a62d-803d-5895-b9ac-de3c32533c0c\",\"Name\")>%",
+     "plain_text": "%<UserText(\"5a88a62d-803d-5895-b9ac-de3c32533c0c\",\"Name\")>%",
+     "text_height": 0.3,
+     "plane_origin": [
+      0.0,
+      6.0,
+      0.0
+     ]
+    }
+   }
+  }
+ }
+}
